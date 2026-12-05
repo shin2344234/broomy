@@ -1,7 +1,13 @@
-# Broomy 1.0.15
+# Broomy 1.0.16
 
 For Crimson Desert exe 1.0.0.3840 (game 2.06.00, Steam build 26949954), the update of 26 November 2026.
 On exe 1.0.0.3732 use Broomy 1.0.14, on exe 1.0.0.3663 use Broomy 1.0.13, and on an older game Broomy 1.0.11.
+
+1.0.16 fixes the side saddle. Each foot used to be turned to one fixed angle
+that ignored the shin, so the feet twisted, and the neck and head jumped a few
+degrees on some frames. The feet now hang off the shins the way they do
+astride, and the neck and head start every frame from the astride pose. It is
+not tested in play.
 
 1.0.15 is the port to 3840, which changed the layout of the game's tables
 and charts. In my game on 3840 the d-pad radials worked, and so did loading
