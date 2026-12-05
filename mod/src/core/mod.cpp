@@ -261,7 +261,9 @@ namespace
         if (g_serving && !give) LOG("[grant] GiveBroomy=0, so no save is given Broomy.");
         if (g_serving && g_sideSaddle)
             LOG("[saddle] SideSaddle=1, so Kliff, Damiane and Oongka ride side-saddle, both legs over Broomy's left "
-                "side: %zu side-saddle clips go in for the astride ones. Getting on and off stays astride.",
+                "side: %zu side-saddle clips go in for the astride ones, each foot on the astride ankle under its "
+                "shin and the neck and head turned from the astride ones on every frame. Getting on and off stays "
+                "astride.",
                 _countof(bm::sidesaddle::kClips));
         else if (g_serving)
             LOG("[saddle] SideSaddle=0, so riders sit astride.");
