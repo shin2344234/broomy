@@ -1,7 +1,13 @@
-# Broomy 1.0.16
+# Broomy 1.0.17
 
-For Crimson Desert exe 1.0.0.3840 (game 2.06.00, Steam build 26949954), the update of 26 November 2026.
-On exe 1.0.0.3732 use Broomy 1.0.14, on exe 1.0.0.3663 use Broomy 1.0.13, and on an older game Broomy 1.0.11.
+For Crimson Desert exe 1.0.0.3999 (game 2.07.00).
+On exe 1.0.0.3840 use Broomy 1.0.16, on exe 1.0.0.3732 use Broomy 1.0.14, on exe 1.0.0.3663 use Broomy 1.0.13, and on an older game Broomy 1.0.11.
+
+1.0.17 is the port to 3999. That update took the class names out of the exe,
+so the plugin finds the loader, the chart, the roster and the requests another
+way. It also reads the new characterinfo and interactioninfo layouts, the new
+map icon and the charts' new node size. It runs on 3999 only. I rode Broomy on
+3999 before this went out.
 
 1.0.16 fixes the side saddle. Each foot used to be turned to one fixed angle
 that ignored the shin, so the feet twisted, and the neck and head jumped a few
