@@ -203,7 +203,14 @@ namespace bm::broomrows
         // Each set is built once from the 3732 one, and the walk of 3840's rows is checked in full by
         // check_tables3840.py (every row of both tables walks to the record's end or, for characterinfo, past
         // _bulletItem).
-        const std::vector<Def>& CharacterDefsFor(bool newLayout)
+        //
+        // Exe 1.0.0.3999 (game 2.07.00) added a u32 after _ownedMercenaryCharacterInfo (0 in all 7,315 rows; its
+        // name is not known) and a u8 after _bulletItem, past the walked fields, so only the u32 matters here. The
+        // container is the 3840 one, so which of the two layouts a table is in is found from the ibex row
+        // (CharacterLayout below). Every one of the 7,315 rows walks through the new field to the
+        // end of the walked fields.
+        // layout 0: 3732, 1: 3840 and 3850, 2: 3999.
+        const std::vector<Def>& CharacterDefsFor(int layout)
         {
             static const std::vector<Def> old(std::begin(kCharacterDefs), std::end(kCharacterDefs));
             static const std::vector<Def> fresh = []
@@ -216,7 +223,17 @@ namespace bm::broomrows
                 }
                 return v;
             }();
-            return newLayout ? fresh : old;
+            static const std::vector<Def> fresher = []
+            {
+                std::vector<Def> v;
+                for (const Def& d : fresh)
+                {
+                    v.push_back(d);
+                    if (!strcmp(d.name, "ownedMercenaryCharacterInfo")) v.push_back(Def{ "u32AfterOwnedMercenary", U32 });
+                }
+                return v;
+            }();
+            return layout == 2 ? fresher : layout == 1 ? fresh : old;
         }
 
         const std::vector<Def>& MapDefsFor(bool newLayout)
@@ -235,6 +252,16 @@ namespace bm::broomrows
             }();
             return newLayout ? fresh : old;
         }
+
+        // InteractionInfo on exe 1.0.0.3999: two more localized strings after _interactionName (the first is
+        // all zero in some rows; both name the row's own key in the others, with subs 0xC60 and 0x860 seen). The
+        // pivots follow them. Every one of the 478 rows walks.
+        constexpr Def kInteractionDefs3999[] = {
+            { "name", Str }, { "key", U32 }, { "flags", Raw, 24 }, { "rewardDropSetInfo", U32 },
+            { "uiKeyTriggerSoundName", U32 }, { "activityGroupInfo", U32 }, { "categoryInfo", U16 },
+            { "inputKeyMapName", U32 }, { "onPreemptionSuccessAiEventKey", U32 }, { "dialogSetInfo", U32 },
+            { "interactionName", Loc }, { "interactionText2", Loc }, { "interactionText3", Loc }, { "pivots", PivotList },
+        };
 
         // UIFilterGroupInfo +0x1725570
         constexpr Def kFilterDefs[] = {
@@ -496,11 +523,11 @@ namespace bm::broomrows
         // means a horse or Broomy (no ibex has a cargo seat). Compiled, a call
         // is 03, the u16 function id, its arguments and a u16 subject, here 0
         // (the actor himself); OR is 00 before its two operands. The function
-        // id of CheckRidingVehicleType is 0x0109 on 3663 and 0x0108 from 3392
+        // id of CheckRidingVehicleType is 0x010A on 3999, 0x0109 on 3663 and 0x0108 from 3392
         // to 3576 (0x0103 before); the one the first row holds is used.
         constexpr uint32_t kHorseType = 0xA50D2251, kIbexType = 0x5B9EB68A;
         constexpr uint32_t kOnHorseRows[] = { 302, 11026, 1000222 };
-        constexpr uint16_t kCheckRidingVehicleType[] = { 0x0109, 0x0108 };
+        constexpr uint16_t kCheckRidingVehicleType[] = { 0x010A, 0x0109, 0x0108 };
         // A horse's load pivots stand Kliff 0.7 m either side of its root and
         // 1.25 m along it, within 1.5 m and 2 m up, facing within 90 degrees.
         // On Broomy that was a spot by the bristles (Seth, test19: "a very
@@ -545,6 +572,11 @@ namespace bm::broomrows
         // (D5673015), as the Horse, Bear and Wyvern rows' are of theirs.
         constexpr const char* kIbexMapMount = "MapIcon_ActorMount(VehicleAlpineIbex Hired)";
         constexpr const char* kMapMount = "MapIcon_ActorMount(VehicleBroomy Hired)";
+        // 3999 moved the same naming to the component MapIcon_Actor, with the properties Vehicle and Mount before
+        // the kind of mount: the ibex row's _uiTemplateName is the hash of this text (6EFEC82D), the Horse row's
+        // of "MapIcon_Actor(Vehicle Mount VehicleHorse Hired)" (0063BE5F) and the Bear row's 11F96DF9.
+        constexpr const char* kIbexMapMount3999 = "MapIcon_Actor(Vehicle Mount VehicleAlpineIbex Hired)";
+        constexpr const char* kMapMount3999 = "MapIcon_Actor(Vehicle Mount VehicleBroomy Hired)";
         constexpr const char* kMapName = "Actor_Vehicle_Broomy_Hired";
         constexpr const char* kMapComponent = "MapIcon_ActorVehicleBroomy_Hired";
         constexpr const char* kIbexMapImage = "textureid(cd_Icon_map_AlpineIbex)";
@@ -625,11 +657,14 @@ namespace bm::broomrows
             // it cannot find. 3840's row names the shared mount component with Broomy's property, so that string
             // has to be here too; before 3840 the row named Broomy's own component.
             const char* texts[] = { ChartUpper(), ChartLower(), kGameplay, kAppearancePath, kSkeleton, kPortrait,
-                                    kMapComponent, kMapMount };
+                                    kMapComponent, kMapMount, kMapMount3999 };
+            // Which naming the game's own strings use: 3999's has the ibex's "MapIcon_Actor(Vehicle Mount ...)".
+            const bool mount3999 = t.NewLayout() && t.Record(Key(kIbexMapMount3999)) != nullptr;
             int added = 0;
             for (const char* text : texts)
             {
-                if (text == kMapMount && !t.NewLayout()) continue;
+                if (text == kMapMount && (!t.NewLayout() || mount3999)) continue;
+                if (text == kMapMount3999 && !mount3999) continue;
                 const uint32_t key = Key(text);
                 if (const std::string* rec = t.Record(key))
                 {
@@ -656,6 +691,29 @@ namespace bm::broomrows
             return true;
         }
 
+        // Which characterinfo layout a table is in. The ibex row is the donor and has to walk to its own name, key
+        // and localized strings; the 3840 layout is tried before the 3999 one.
+        int CharacterLayout(const tablefile::Table& t)
+        {
+            if (!t.NewLayout()) return 0;
+            const std::string* src = t.Record(kIbexKey);
+            if (!src) return 1;
+            for (int layout = 1; layout <= 2; ++layout)
+            {
+                const std::vector<Def>& defs = CharacterDefsFor(layout);
+                Walked w;
+                std::string why;
+                uint32_t sub = 0;
+                uint8_t type = 0;
+                if (Walk(*src, defs.data(), defs.size(), w, why, false) && Text(*src, w.At("name")) == "Riding_AlpineIbex_1" &&
+                    Get<uint32_t>(*src, w, "key") == kIbexKey && IsLocalizedOf(*src, w.At("characterName"), kIbexKey, sub, type) &&
+                    sub == 0x30 && IsLocalizedOf(*src, w.At("characterDesc"), kIbexKey, sub, type) && sub == 0x31 &&
+                    Get<uint16_t>(*src, w, "vehicleInfo") == kIbexVehicle)
+                    return layout;
+            }
+            return 1;
+        }
+
         // Each row's _mercenaryInfo, the key of its mercenary list, read at its place in the record (-1 for 255,
         // which is "none").
         void MercenaryInfoByRow(const tablefile::Table& t, std::vector<int16_t>& out)
@@ -663,7 +721,7 @@ namespace bm::broomrows
             out.assign(t.Rows(), -1);
             Walked w;
             std::string why;
-            const std::vector<Def>& defs = CharacterDefsFor(t.NewLayout());
+            const std::vector<Def>& defs = CharacterDefsFor(CharacterLayout(t));
             for (size_t row = 0; row < t.Rows(); ++row)
             {
                 const std::string& rec = t.RecordAt(row);
@@ -683,7 +741,7 @@ namespace bm::broomrows
                 return false;
             }
             Walked w;
-            const std::vector<Def>& charDefs = CharacterDefsFor(t.NewLayout());
+            const std::vector<Def>& charDefs = CharacterDefsFor(CharacterLayout(t));
             if (!Walk(*src, charDefs.data(), charDefs.size(), w, why, false))
             {
                 why = "characterinfo 29448: " + why;
@@ -983,6 +1041,13 @@ namespace bm::broomrows
 
         bool WalkInteraction(const std::string& rec, Walked& w, std::string& why)
         {
+            // The 3999 layout first: read as a 3840 row it has a count of pivots that is not one, and read the
+            // other way a 3840 row's pivots are not two localized strings. The callers check each row's name and
+            // pivots as well.
+            std::string why3999;
+            if (Walk(rec, kInteractionDefs3999, std::size(kInteractionDefs3999), w, why3999, false) &&
+                w.pivots.size() <= 8)
+                return true;
             return Walk(rec, kInteractionDefs, std::size(kInteractionDefs), w, why, false);
         }
 
@@ -1343,9 +1408,11 @@ namespace bm::broomrows
                 w = Walked();
                 walked = Walk(*src, kMapDefs3576, std::size(kMapDefs3576), w, why, true);
             }
+            // The 3999 naming first: the row's template is the hash of "MapIcon_Actor(Vehicle Mount ...)" there.
+            const bool mount3999 = walked && t.NewLayout() && Get<uint32_t>(*src, w, "uiTemplateName") == Key(kIbexMapMount3999);
             if (!walked ||
                 Text(*src, w.At("name")) != kIbexMapName || Get<uint32_t>(*src, w, "key") != kIbexMapTexture ||
-                Get<uint32_t>(*src, w, "uiTemplateName") != Key(t.NewLayout() ? kIbexMapMount : kIbexMapComponent))
+                (!mount3999 && Get<uint32_t>(*src, w, "uiTemplateName") != Key(t.NewLayout() ? kIbexMapMount : kIbexMapComponent)))
             {
                 why = "uimaptextureinfo 5347 is not Actor_Vehicle_AlpineIbex_Hired";
                 return false;
@@ -1362,7 +1429,7 @@ namespace bm::broomrows
             std::string rec;
             if (!Rewrite(*src, w, { { "name", NameBlock(kMapName) },
                                     { "key", Bytes<uint32_t>(kBroomyKey) },
-                                    { "uiTemplateName", Bytes<uint32_t>(Key(t.NewLayout() ? kMapMount : kMapComponent)) },
+                                    { "uiTemplateName", Bytes<uint32_t>(Key(mount3999 ? kMapMount3999 : t.NewLayout() ? kMapMount : kMapComponent)) },
                                     { "filterGroupName", Localized(type[0], kBroomyKey, sub[0]) },
                                     { "tooltipText", Localized(type[1], kBroomyKey, sub[1]) } }, rec, why))
                 return false;
