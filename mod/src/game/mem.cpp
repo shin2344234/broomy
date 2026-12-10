@@ -411,6 +411,30 @@ namespace bm::mem
         return n;
     }
 
+    int FindDataPointers(uintptr_t value, uintptr_t* out, int max)
+    {
+        const Module& m = Game();
+        if (!m.base || max <= 0) return 0;
+        const uintptr_t end = m.base + m.size;
+        int n = 0;
+        uintptr_t a = m.base;
+        MEMORY_BASIC_INFORMATION mbi{};
+        while (a < end && n < max && VirtualQuery(reinterpret_cast<LPCVOID>(a), &mbi, sizeof mbi) == sizeof mbi)
+        {
+            const uintptr_t rb = reinterpret_cast<uintptr_t>(mbi.BaseAddress);
+            uintptr_t re = rb + mbi.RegionSize;
+            if (re > end) re = end;
+            const bool exec = (mbi.Protect & (PAGE_EXECUTE | PAGE_EXECUTE_READ | PAGE_EXECUTE_READWRITE |
+                                              PAGE_EXECUTE_WRITECOPY)) != 0;
+            if (mbi.State == MEM_COMMIT && ReadableProtect(mbi.Protect) && !exec)
+                for (uintptr_t p = (rb + 7) & ~static_cast<uintptr_t>(7); p + 8 <= re && n < max; p += 8)
+                    if (*reinterpret_cast<const uint64_t*>(p) == value) out[n++] = p;
+            if (mbi.RegionSize == 0) break;
+            a = rb + mbi.RegionSize;
+        }
+        return n;
+    }
+
     // outAll collects every global holding one of these vtables instead of
     // stopping at the first. There is more than one ClientActorManager in
     // memory and the first found is not necessarily the live one.

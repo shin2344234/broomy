@@ -81,24 +81,41 @@ namespace
     bool HookLeaf()
     {
         uintptr_t vt[2] = {};
-        if (bm::mem::FindVtablesByName(kRtti_ClientChartComponent, vt, 2) != 1)
+        const uintptr_t head = bm::mem::FindUnique(kSig_ChartLeaf);
+        uintptr_t at = 0;
+        if (bm::mem::FindVtablesByName(kRtti_ClientChartComponent, vt, 2) == 1)
+        {
+            unsigned slot = kSlot_ChartDataLeaf;
+            if (head)
+                for (unsigned i = 60; i < 100; ++i)
+                {
+                    uintptr_t p = 0;
+                    if (bm::mem::ReadPtr(vt[0] + i * 8, &p) && p == head)
+                    {
+                        slot = i;
+                        break;
+                    }
+                }
+            at = vt[0] + slot * 8;
+        }
+        else if (head)
+        {
+            // 3999 has no RTTI for the game's classes: the slot is the one
+            // data qword that holds the leaf check's address.
+            uintptr_t refs[2] = {};
+            if (bm::mem::FindDataPointers(head, refs, 2) == 1)
+            {
+                at = refs[0];
+                LOG("[call] no RTTI for the chart component: the leaf check's one data pointer is at +0x%llX.",
+                    static_cast<unsigned long long>(bm::mem::Rva(at)));
+            }
+        }
+        if (!at)
         {
             LOG_ERR("[call] the client's character control component was not found, so a call while falling with "
                     "Broomy chosen brings Blackstar.");
             return false;
         }
-        unsigned slot = kSlot_ChartDataLeaf;
-        if (const uintptr_t head = bm::mem::FindUnique(kSig_ChartLeaf))
-            for (unsigned i = 60; i < 100; ++i)
-            {
-                uintptr_t p = 0;
-                if (bm::mem::ReadPtr(vt[0] + i * 8, &p) && p == head)
-                {
-                    slot = i;
-                    break;
-                }
-            }
-        const uintptr_t at = vt[0] + slot * 8;
         uintptr_t fn = 0;
         DWORD old = 0;
         if (!bm::mem::ReadPtr(at, &fn) || !bm::mem::InImage(fn) ||
@@ -123,7 +140,8 @@ namespace bm::callgate
 
     bool Install()
     {
-        const uintptr_t at = bm::mem::Find(kSig_ReserveSlotChange);
+        uintptr_t at = bm::mem::Find(kSig_ReserveSlotChange);
+        if (!at) at = bm::mem::Find(kSig_ReserveSlotChange3999);
         char why[128] = {};
         if (!at || !bm::farhook::Install("reserve slot change", at, reinterpret_cast<void*>(&SlotChangeDetour),
                                          reinterpret_cast<void**>(&g_slotOriginal), why, sizeof why))

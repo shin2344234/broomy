@@ -64,6 +64,12 @@ namespace bm::mem
     const char* RttiShort(uintptr_t obj);
     // All vtables whose COL names exactly `decoratedName`; returns the count.
     int FindVtablesByName(const char* decoratedName, uintptr_t* out, int max);
+    // Aligned qwords in the module's readable, non-executable pages that hold
+    // `value`; returns how many (at most max) and their addresses. From exe
+    // 1.0.0.3999 the game's own classes carry no RTTI, so a vtable is found by
+    // a function it holds. Executable pages are skipped because a hook's stub
+    // keeps absolute addresses there.
+    int FindDataPointers(uintptr_t value, uintptr_t* out, int max);
     // Scan writable, non-executable sections for a qword pointing at an object
     // whose first qword is one of the vtables. Returns the global's address or 0.
     uintptr_t FindGlobalHoldingVtable(const uintptr_t* vtables, int n, long* candidates = nullptr);

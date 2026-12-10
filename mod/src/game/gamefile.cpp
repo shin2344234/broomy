@@ -405,8 +405,31 @@ namespace bm::gamefile
                     break;
                 }
             }
-        if (mem::FindVtablesByName(kRtti_ResourceLoader, vt, 2) == 1 &&
-            mem::ReadPtr(vt[0] + asyncSlot * 8, &async) && mem::InImage(async) &&
+        bool haveAsync = false;
+        if (mem::FindVtablesByName(kRtti_ResourceLoader, vt, 2) == 1)
+            haveAsync = mem::ReadPtr(vt[0] + asyncSlot * 8, &async) && mem::InImage(async);
+        else
+        {
+            // 3999 has no RTTI for the game's classes. Read sits in two tables
+            // (the loader's and the one it derives from, 3850's +0x5CCA900 and
+            // +0x5CBB078), and the function after it is the async load in both.
+            uintptr_t refs[8] = {};
+            const int found = mem::FindDataPointers(read, refs, 8);
+            int agree = 0;
+            for (int i = 0; i < found; ++i)
+            {
+                uintptr_t fn = 0;
+                if (!mem::ReadPtr(refs[i] + 8, &fn) || !mem::InImage(fn)) { agree = 0; break; }
+                if (i == 0) async = fn;
+                else if (fn != async) { agree = 0; break; }
+                ++agree;
+            }
+            haveAsync = agree > 0 && agree == found;
+            asyncSlot = 0;
+            LOG("[files] no RTTI for the loader: %d table(s) hold Read%s.", found,
+                haveAsync ? ", all name the same function after it" : ", and they do not agree on the one after it");
+        }
+        if (haveAsync &&
             farhook::Install("async load", async, reinterpret_cast<void*>(&AsyncDetour),
                              reinterpret_cast<void**>(&g_asyncOriginal), why3, sizeof why3))
         {
@@ -423,8 +446,8 @@ namespace bm::gamefile
                         if (off >= 0x100 && off < 0x800) g_jobOffset = off;
                         break;
                     }
-            LOG("[files] loads redirected at the async load (vtable slot %u), +0x%llX; the job pointer is at thread "
-                "block +0x%X.", asyncSlot, static_cast<unsigned long long>(mem::Rva(async)), g_jobOffset);
+            LOG("[files] loads redirected at the async load (vtable slot %u%s), +0x%llX; the job pointer is at thread "
+                "block +0x%X.", asyncSlot, asyncSlot ? "" : ", the one after Read, found without RTTI", static_cast<unsigned long long>(mem::Rva(async)), g_jobOffset);
         }
         else
         {

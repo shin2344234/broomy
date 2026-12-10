@@ -19,6 +19,14 @@ namespace
     constexpr const char* kSig_MoveUpdateCall =
         "4D 8D ?? ?? ?? 00 00 4C 8D 45 B0 48 8B CF E8 ?? ?? ?? ?? C5 7A 10 55 C4";
     constexpr unsigned kCallOffset = 14;
+    // 3999 (+0xC6B09C, the caller +0xC6AE70, the update +0xC6A750): the
+    // `lea r9,[r14+114h]` that opened the pattern is gone (the update no longer
+    // reads its fourth argument), and the record is at [rbp-40h]. The call is
+    // 7 bytes in. The pattern runs on to the `test r12b,r12b; jz` after it.
+    constexpr const char* kSig_MoveUpdateCall3999 =
+        "4C 8D 45 ?? 48 8B CF E8 ?? ?? ?? ?? C5 7A 10 55 ?? C5 7A 10 ?? ?? ?? ?? ?? C5 FA 6F ?? ?? ?? ?? ?? 45 84 E4 "
+        "0F 84";
+    constexpr unsigned kCallOffset3999 = 7;
 
     // The speed record's word 6 (+0x18) is the state's speed in m/s. The
     // caller keeps the speed it started moving at in the object at +0x11C
@@ -211,7 +219,14 @@ namespace bm::analogspeed
             return false;
         }
         size_t hits = 0;
-        const uintptr_t at = mem::FindUnique(kSig_MoveUpdateCall, &hits);
+        uintptr_t at = mem::FindUnique(kSig_MoveUpdateCall, &hits);
+        unsigned callOffset = kCallOffset;
+        if (!at)
+        {
+            size_t hits3999 = 0;
+            at = mem::FindUnique(kSig_MoveUpdateCall3999, &hits3999);
+            if (at) callOffset = kCallOffset3999;
+        }
         if (!at)
         {
             LOG_ERR("[speed] the movement update's call was found %zu times, so Broomy flies at full speed whatever "
@@ -219,7 +234,7 @@ namespace bm::analogspeed
             return false;
         }
         char why[128] = {};
-        if (!farhook::InstallOverJump("movement update call", at + kCallOffset, reinterpret_cast<void*>(&Detour),
+        if (!farhook::InstallOverJump("movement update call", at + callOffset, reinterpret_cast<void*>(&Detour),
                                       reinterpret_cast<void**>(&g_original), why, sizeof why))
         {
             LOG_ERR("[speed] could not hook the movement update's call: %s", why);
