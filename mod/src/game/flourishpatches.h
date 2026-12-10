@@ -12,8 +12,8 @@
 namespace bm::broomchart
 {
     inline constexpr HoverPatch kFlourishPatches[] = {
-        { 0, 0x31C4D, 0x8CCB6025, 0xE851DFDF },   // m0004_dragon_upper b93 target 8CCB6025 -> E851DFDF, the end of that glide
-        { 0, 0x31C85, 0x08415CA5, 0xDD65089B },   // m0004_dragon_upper b94 target 08415CA5 -> DD65089B, the end of that glide
+        { 0, 0x31CC1, 0x8CCB6025, 0xE851DFDF },   // m0004_dragon_upper b93 target 8CCB6025 -> E851DFDF, the end of that glide
+        { 0, 0x31CF9, 0x08415CA5, 0xDD65089B },   // m0004_dragon_upper b94 target 08415CA5 -> DD65089B, the end of that glide
         { 1, 0x0EA80, 0x04222200, 0x04222700 },   // m0004_ride_dragon_lower b1 -> 8D6C25B2
         { 1, 0x0EB60, 0x04222200, 0x04222700 },   // m0004_ride_dragon_lower b5 -> 8D6C25B2
         { 1, 0x0EB98, 0x04222200, 0x04222700 },   // m0004_ride_dragon_lower b6 -> 8AE6B609

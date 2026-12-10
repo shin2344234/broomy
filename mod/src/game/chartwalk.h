@@ -37,6 +37,7 @@ namespace bm::chartwalk
         uint32_t branches = 0, branchCount = 0;
         uint32_t slots = 0, slotCount = 0;
         uint32_t events = 0, eventBytes = 0;   // the chart's frame event buffer
+        uint32_t array3 = 0xA0;                // the size of node array 3's records in this chart
 
         uint32_t U32(uint32_t at) const;
         uint16_t U16(uint32_t at) const;

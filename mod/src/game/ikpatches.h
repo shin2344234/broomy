@@ -13,9 +13,9 @@
 namespace bm::broomchart
 {
     inline constexpr HoverPatch kIkPatches[] = {
-        { 0, 0x21E24, 0x4B495F42, 0x6F425F42 },   // m0004_dragon_upper: B_IK_Head_00 -> B_Body_00, bytes 0-3
-        { 0, 0x21E28, 0x6165485F, 0x305F7964 },   // m0004_dragon_upper: B_IK_Head_00 -> B_Body_00, bytes 4-7
-        { 0, 0x21E2C, 0x30305F64, 0x00000030 },   // m0004_dragon_upper: B_IK_Head_00 -> B_Body_00, bytes 8-11
+        { 0, 0x21E98, 0x4B495F42, 0x6F425F42 },   // m0004_dragon_upper: B_IK_Head_00 -> B_Body_00, bytes 0-3
+        { 0, 0x21E9C, 0x6165485F, 0x305F7964 },   // m0004_dragon_upper: B_IK_Head_00 -> B_Body_00, bytes 4-7
+        { 0, 0x21EA0, 0x30305F64, 0x00000030 },   // m0004_dragon_upper: B_IK_Head_00 -> B_Body_00, bytes 8-11
         { 2, 0x06EAE, 0x4B495F42, 0x6F425F42 },   // m0004_ride_dragon_upper: B_IK_Head_00 -> B_Body_00, bytes 0-3
         { 2, 0x06EB2, 0x6165485F, 0x305F7964 },   // m0004_ride_dragon_upper: B_IK_Head_00 -> B_Body_00, bytes 4-7
         { 2, 0x06EB6, 0x30305F64, 0x00000030 },   // m0004_ride_dragon_upper: B_IK_Head_00 -> B_Body_00, bytes 8-11

@@ -16,8 +16,8 @@
 namespace bm::broomchart
 {
     inline constexpr HoverPatch kGroundPatches[] = {
-        { 0, 0x30865, 0xA9D16F76, 0x622E5BEC },   // m0004_dragon_upper entry 866C7489 branch 2 target_hash
-        { 0, 0x28ED3, 0x00000001, 0x00000101 },   // m0004_dragon_upper 866C7489 attributes, Idle added
-        { 0, 0x2C173, 0x00000001, 0x00000101 },   // m0004_dragon_upper CB1CB87C attributes, Idle added
+        { 0, 0x308D9, 0xA9D16F76, 0x622E5BEC },   // m0004_dragon_upper entry 866C7489 branch 2 target_hash
+        { 0, 0x28F47, 0x00000001, 0x00000101 },   // m0004_dragon_upper 866C7489 attributes, Idle added
+        { 0, 0x2C1E7, 0x00000001, 0x00000101 },   // m0004_dragon_upper CB1CB87C attributes, Idle added
     };
 }

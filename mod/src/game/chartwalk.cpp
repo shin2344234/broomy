@@ -8,7 +8,8 @@ namespace
     // grew array 3's records (AI move speeds) from 0x94 bytes to 0xA0: in
     // the Wyvern's m0004_dragon_upper.paac the 29 nodes with one each grew
     // by 12 bytes, and the offsets in their array tables moved with them.
-    // Kliff's and the riding charts have none.
+    // Kliff's and the riding charts have none. Exe 1.0.0.3999 grew them by 4
+    // more (0xA4), so a chart that does not walk with 0xA0 is walked with 0xA4.
     constexpr uint32_t kArraySizes[] = { 12, 16, 0x68, 0xA0, 24, 36, 12, 96, 12, 12, 16 };
     constexpr int kArrays = sizeof kArraySizes / sizeof kArraySizes[0];
     constexpr uint32_t kArrayTable = 0x70;   // u16 offset, u8 count, u8 0, per array
@@ -89,7 +90,7 @@ namespace bm::chartwalk
         const uint32_t h = nodes[node];
         if (array < 0 || array >= kArrays || !data[h + kArrayTable + 4 * array + 2]) return 0;
         uint32_t at = h + kNodeHeader;
-        for (int i = 0; i < array; ++i) at += data[h + kArrayTable + 4 * i + 2] * kArraySizes[i];
+        for (int i = 0; i < array; ++i) at += data[h + kArrayTable + 4 * i + 2] * (i == 3 ? array3 : kArraySizes[i]);
         return at;
     }
 
@@ -103,9 +104,10 @@ namespace bm::chartwalk
 
     namespace
     {
-    bool WalkWith(const uint8_t* data, uint32_t size, Chart& c, const char*& why, unsigned stubBytes)
+    bool WalkWith(const uint8_t* data, uint32_t size, Chart& c, const char*& why, unsigned stubBytes, uint32_t array3)
     {
         c = Chart();
+        c.array3 = array3;
         c.data = data;
         c.size = size;
         Reader r{ data, size };
@@ -129,7 +131,7 @@ namespace bm::chartwalk
                     why = "a node array count is over 255";
                     return false;
                 }
-                bytes += data[h + kArrayTable + 4 * i + 2] * kArraySizes[i];
+                bytes += data[h + kArrayTable + 4 * i + 2] * (i == 3 ? array3 : kArraySizes[i]);
             }
             r.Skip(bytes);
             c.nodes.push_back(h);
@@ -184,9 +186,10 @@ namespace bm::chartwalk
     // does not walk with it is walked without.
     bool Walk(const uint8_t* data, uint32_t size, Chart& c, const char*& why)
     {
-        if (WalkWith(data, size, c, why, 22)) return true;
+        if (WalkWith(data, size, c, why, 22, 0xA0)) return true;
         const char* first = why;
-        if (WalkWith(data, size, c, why, 0)) return true;
+        if (WalkWith(data, size, c, why, 0, 0xA0)) return true;
+        if (WalkWith(data, size, c, why, 0, 0xA4)) return true;
         why = first;
         return false;
     }

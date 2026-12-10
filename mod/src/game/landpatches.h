@@ -13,11 +13,11 @@
 namespace bm::broomchart
 {
     inline constexpr HoverPatch kLandPatches[] = {
-        { 1, 0x0E2CE, 0x00000282, 0x000000C6 },   // m0004_ride_dragon_lower guard token w104 word 0: camera setting -> vertical speed under -3
+        { 1, 0x0E2CE, 0x00000283, 0x000000C6 },   // m0004_ride_dragon_lower guard token w104 word 0: camera setting -> vertical speed under -3
         { 1, 0x0E2D2, 0x00000007, 0x00000001 },   // m0004_ride_dragon_lower guard token w104 word 1: camera setting -> vertical speed under -3
         { 1, 0x0E2D6, 0x00000001, 0xC0400000 },   // m0004_ride_dragon_lower guard token w104 word 2: camera setting -> vertical speed under -3
         { 1, 0x0E2DA, 0x00000008, 0x00000005 },   // m0004_ride_dragon_lower guard token w104 word 3: camera setting -> vertical speed under -3
-        { 1, 0x0E2E2, 0x00000246, 0x000000C6 },   // m0004_ride_dragon_lower guard token w109 word 0: pitch -> vertical speed under -3
+        { 1, 0x0E2E2, 0x00000247, 0x000000C6 },   // m0004_ride_dragon_lower guard token w109 word 0: pitch -> vertical speed under -3
         { 1, 0x0E2E6, 0x00000005, 0x00000001 },   // m0004_ride_dragon_lower guard token w109 word 1: pitch -> vertical speed under -3
         { 1, 0x0E2EA, 0x00000000, 0xC0400000 },   // m0004_ride_dragon_lower guard token w109 word 2: pitch -> vertical speed under -3
         { 1, 0x0E2EE, 0x00000000, 0x00000005 },   // m0004_ride_dragon_lower guard token w109 word 3: pitch -> vertical speed under -3

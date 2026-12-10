@@ -112,366 +112,366 @@ namespace bm::broomchart
         { 0, 0x07BB9, 0x000002B6, 0x0000005E },   // m0004_dragon_upper voice
         { 0, 0x07CAE, 0x000002B6, 0x0000005E },   // m0004_dragon_upper voice
         { 0, 0x07DA3, 0x000002B6, 0x0000005E },   // m0004_dragon_upper voice
-        { 0, 0x0A36F, 0x000005E2, 0x0000005E },   // m0004_dragon_upper voice
-        { 0, 0x0A584, 0x000005E2, 0x0000005E },   // m0004_dragon_upper voice
-        { 0, 0x0A942, 0x000005E2, 0x0000005E },   // m0004_dragon_upper voice
-        { 0, 0x0AB57, 0x000005E2, 0x0000005E },   // m0004_dragon_upper voice
-        { 0, 0x0AD14, 0x000006B1, 0x0000005E },   // m0004_dragon_upper effect switch
-        { 0, 0x0AEA9, 0x0000013C, 0x0000005E },   // m0004_dragon_upper voice
-        { 0, 0x0B03E, 0x0000013C, 0x0000005E },   // m0004_dragon_upper voice
-        { 0, 0x0B1D3, 0x000006B1, 0x0000005E },   // m0004_dragon_upper effect switch
-        { 0, 0x0B368, 0x0000013C, 0x0000005E },   // m0004_dragon_upper voice
-        { 0, 0x0B4FD, 0x0000013C, 0x0000005E },   // m0004_dragon_upper voice
-        { 0, 0x0B692, 0x000006B1, 0x0000005E },   // m0004_dragon_upper effect switch
-        { 0, 0x0B827, 0x0000070D, 0x0000005E },   // m0004_dragon_upper effect switch
-        { 0, 0x0B83B, 0x00000769, 0x0000005E },   // m0004_dragon_upper effect switch
-        { 0, 0x0B84F, 0x000007C5, 0x0000005E },   // m0004_dragon_upper voice
-        { 0, 0x0B9F8, 0x000007C5, 0x0000005E },   // m0004_dragon_upper voice
-        { 0, 0x0BBB5, 0x000006B1, 0x0000005E },   // m0004_dragon_upper effect switch
-        { 0, 0x0BD4A, 0x0000013C, 0x0000005E },   // m0004_dragon_upper voice
-        { 0, 0x0BEF3, 0x0000013C, 0x0000005E },   // m0004_dragon_upper voice
-        { 0, 0x0C199, 0x0000013C, 0x0000005E },   // m0004_dragon_upper voice
-        { 0, 0x0C30A, 0x0000013C, 0x0000005E },   // m0004_dragon_upper voice
-        { 0, 0x0C44F, 0x0000081E, 0x0000005E },   // m0004_dragon_upper camera shake
-        { 0, 0x0C463, 0x0000082D, 0x0000005E },   // m0004_dragon_upper rumble
-        { 0, 0x0C477, 0x0000081E, 0x0000005E },   // m0004_dragon_upper camera shake
-        { 0, 0x0C48B, 0x0000082D, 0x0000005E },   // m0004_dragon_upper rumble
-        { 0, 0x0C49F, 0x0000083F, 0x0000005E },   // m0004_dragon_upper blur
-        { 0, 0x0C4C7, 0x0000081E, 0x0000005E },   // m0004_dragon_upper camera shake
-        { 0, 0x0C4DB, 0x00000836, 0x0000005E },   // m0004_dragon_upper rumble
-        { 0, 0x0C5F8, 0x000005E2, 0x0000005E },   // m0004_dragon_upper voice
-        { 0, 0x0C620, 0x0000081E, 0x0000005E },   // m0004_dragon_upper camera shake
-        { 0, 0x0C634, 0x0000082D, 0x0000005E },   // m0004_dragon_upper rumble
-        { 0, 0x0C648, 0x0000081E, 0x0000005E },   // m0004_dragon_upper camera shake
-        { 0, 0x0C65C, 0x0000082D, 0x0000005E },   // m0004_dragon_upper rumble
-        { 0, 0x0C670, 0x0000083F, 0x0000005E },   // m0004_dragon_upper blur
-        { 0, 0x0C684, 0x0000088C, 0x0000005E },   // m0004_dragon_upper effect
-        { 0, 0x0C698, 0x000008E6, 0x0000005E },   // m0004_dragon_upper effect
-        { 0, 0x0C6C0, 0x0000081E, 0x0000005E },   // m0004_dragon_upper camera shake
-        { 0, 0x0C6D4, 0x00000836, 0x0000005E },   // m0004_dragon_upper rumble
-        { 0, 0x0C97A, 0x000002B6, 0x0000005E },   // m0004_dragon_upper voice
-        { 0, 0x0CB2B, 0x000002D8, 0x0000005E },   // m0004_dragon_upper effect
-        { 0, 0x0CB3F, 0x00000332, 0x0000005E },   // m0004_dragon_upper effect
-        { 0, 0x0CB67, 0x000002B6, 0x0000005E },   // m0004_dragon_upper voice
-        { 0, 0x0CB7B, 0x000003E6, 0x0000005E },   // m0004_dragon_upper effect
-        { 0, 0x0CB8F, 0x000002D8, 0x0000005E },   // m0004_dragon_upper effect
-        { 0, 0x0CBA3, 0x00000332, 0x0000005E },   // m0004_dragon_upper effect
-        { 0, 0x0CBB7, 0x000003E6, 0x0000005E },   // m0004_dragon_upper effect
-        { 0, 0x0CBCB, 0x00000440, 0x0000005E },   // m0004_dragon_upper effect
-        { 0, 0x0CBDF, 0x000003E6, 0x0000005E },   // m0004_dragon_upper effect
-        { 0, 0x0CBF3, 0x000002D8, 0x0000005E },   // m0004_dragon_upper effect
-        { 0, 0x0CC07, 0x00000332, 0x0000005E },   // m0004_dragon_upper effect
-        { 0, 0x0CC1B, 0x000003E6, 0x0000005E },   // m0004_dragon_upper effect
-        { 0, 0x0CDCC, 0x00000940, 0x0000005E },   // m0004_dragon_upper effect
-        { 0, 0x0CDF4, 0x000002B6, 0x0000005E },   // m0004_dragon_upper voice
-        { 0, 0x0CE08, 0x00000940, 0x0000005E },   // m0004_dragon_upper effect
-        { 0, 0x0CE1C, 0x00000940, 0x0000005E },   // m0004_dragon_upper effect
-        { 0, 0x0CE30, 0x00000940, 0x0000005E },   // m0004_dragon_upper effect
-        { 0, 0x0CFF5, 0x000002B6, 0x0000005E },   // m0004_dragon_upper voice
-        { 0, 0x0D1BA, 0x000002B6, 0x0000005E },   // m0004_dragon_upper voice
-        { 0, 0x0D37F, 0x000002B6, 0x0000005E },   // m0004_dragon_upper voice
-        { 0, 0x0D4BC, 0x0000081E, 0x0000005E },   // m0004_dragon_upper camera shake
-        { 0, 0x0D4D0, 0x0000082D, 0x0000005E },   // m0004_dragon_upper rumble
-        { 0, 0x0D4E4, 0x0000081E, 0x0000005E },   // m0004_dragon_upper camera shake
-        { 0, 0x0D4F8, 0x0000082D, 0x0000005E },   // m0004_dragon_upper rumble
-        { 0, 0x0D50C, 0x0000083F, 0x0000005E },   // m0004_dragon_upper blur
-        { 0, 0x0D534, 0x0000081E, 0x0000005E },   // m0004_dragon_upper camera shake
-        { 0, 0x0D548, 0x00000836, 0x0000005E },   // m0004_dragon_upper rumble
-        { 0, 0x0D6ED, 0x000005E2, 0x0000005E },   // m0004_dragon_upper voice
-        { 0, 0x0D715, 0x0000081E, 0x0000005E },   // m0004_dragon_upper camera shake
-        { 0, 0x0D729, 0x0000082D, 0x0000005E },   // m0004_dragon_upper rumble
-        { 0, 0x0D73D, 0x0000081E, 0x0000005E },   // m0004_dragon_upper camera shake
-        { 0, 0x0D751, 0x0000082D, 0x0000005E },   // m0004_dragon_upper rumble
-        { 0, 0x0D765, 0x0000083F, 0x0000005E },   // m0004_dragon_upper blur
-        { 0, 0x0D779, 0x0000088C, 0x0000005E },   // m0004_dragon_upper effect
-        { 0, 0x0D78D, 0x000008E6, 0x0000005E },   // m0004_dragon_upper effect
-        { 0, 0x0D7B5, 0x0000081E, 0x0000005E },   // m0004_dragon_upper camera shake
-        { 0, 0x0D7C9, 0x00000836, 0x0000005E },   // m0004_dragon_upper rumble
-        { 0, 0x0DA23, 0x00000A03, 0x0000005E },   // m0004_dragon_upper effect
-        { 0, 0x0DA37, 0x000009A9, 0x0000005E },   // m0004_dragon_upper effect
-        { 0, 0x0DB50, 0x00000A03, 0x0000005E },   // m0004_dragon_upper effect
-        { 0, 0x0DB64, 0x000009A9, 0x0000005E },   // m0004_dragon_upper effect
-        { 0, 0x0DC7D, 0x00000A03, 0x0000005E },   // m0004_dragon_upper effect
-        { 0, 0x0DC91, 0x000009A9, 0x0000005E },   // m0004_dragon_upper effect
-        { 0, 0x0E091, 0x00000A9D, 0x0000005E },   // m0004_dragon_upper effect
-        { 0, 0x0E0B9, 0x000009A9, 0x0000005E },   // m0004_dragon_upper effect
-        { 0, 0x0E1BE, 0x00000A9D, 0x0000005E },   // m0004_dragon_upper effect
-        { 0, 0x0E1E6, 0x000009A9, 0x0000005E },   // m0004_dragon_upper effect
-        { 0, 0x0E2EB, 0x00000A9D, 0x0000005E },   // m0004_dragon_upper effect
-        { 0, 0x0E313, 0x000009A9, 0x0000005E },   // m0004_dragon_upper effect
-        { 0, 0x0E404, 0x00000A03, 0x0000005E },   // m0004_dragon_upper effect
-        { 0, 0x0E418, 0x000009A9, 0x0000005E },   // m0004_dragon_upper effect
-        { 0, 0x0E531, 0x00000A03, 0x0000005E },   // m0004_dragon_upper effect
-        { 0, 0x0E545, 0x000009A9, 0x0000005E },   // m0004_dragon_upper effect
-        { 0, 0x0E65E, 0x00000A03, 0x0000005E },   // m0004_dragon_upper effect
-        { 0, 0x0E672, 0x000009A9, 0x0000005E },   // m0004_dragon_upper effect
-        { 0, 0x0EA86, 0x00000A9D, 0x0000005E },   // m0004_dragon_upper effect
-        { 0, 0x0EAAE, 0x000009A9, 0x0000005E },   // m0004_dragon_upper effect
-        { 0, 0x0EBC7, 0x000007C5, 0x0000005E },   // m0004_dragon_upper voice
-        { 0, 0x0EBDB, 0x00000A9D, 0x0000005E },   // m0004_dragon_upper effect
-        { 0, 0x0EC03, 0x000009A9, 0x0000005E },   // m0004_dragon_upper effect
-        { 0, 0x0ED1C, 0x000007C5, 0x0000005E },   // m0004_dragon_upper voice
-        { 0, 0x0ED30, 0x00000A9D, 0x0000005E },   // m0004_dragon_upper effect
-        { 0, 0x0ED58, 0x000009A9, 0x0000005E },   // m0004_dragon_upper effect
-        { 0, 0x0EE49, 0x00000A03, 0x0000005E },   // m0004_dragon_upper effect
-        { 0, 0x0EE5D, 0x000009A9, 0x0000005E },   // m0004_dragon_upper effect
-        { 0, 0x0EF76, 0x00000A03, 0x0000005E },   // m0004_dragon_upper effect
-        { 0, 0x0EF8A, 0x000009A9, 0x0000005E },   // m0004_dragon_upper effect
-        { 0, 0x0F0A3, 0x00000A03, 0x0000005E },   // m0004_dragon_upper effect
-        { 0, 0x0F0B7, 0x000009A9, 0x0000005E },   // m0004_dragon_upper effect
-        { 0, 0x0F4CB, 0x00000A9D, 0x0000005E },   // m0004_dragon_upper effect
-        { 0, 0x0F4F3, 0x000009A9, 0x0000005E },   // m0004_dragon_upper effect
-        { 0, 0x0F60C, 0x000007C5, 0x0000005E },   // m0004_dragon_upper voice
-        { 0, 0x0F634, 0x00000A9D, 0x0000005E },   // m0004_dragon_upper effect
-        { 0, 0x0F670, 0x000009A9, 0x0000005E },   // m0004_dragon_upper effect
-        { 0, 0x0F789, 0x00000A9D, 0x0000005E },   // m0004_dragon_upper effect
-        { 0, 0x0F7B1, 0x000009A9, 0x0000005E },   // m0004_dragon_upper effect
-        { 0, 0x0F95F, 0x00000A9D, 0x0000005E },   // m0004_dragon_upper effect
-        { 0, 0x0F987, 0x000009A9, 0x0000005E },   // m0004_dragon_upper effect
-        { 0, 0x0FA54, 0x0000013C, 0x0000005E },   // m0004_dragon_upper voice
-        { 0, 0x0FB21, 0x0000013C, 0x0000005E },   // m0004_dragon_upper voice
-        { 0, 0x0FBEE, 0x0000013C, 0x0000005E },   // m0004_dragon_upper voice
-        { 0, 0x0FEE6, 0x00000BAE, 0x0000005E },   // m0004_dragon_upper voice
-        { 0, 0x100B8, 0x00000A03, 0x0000005E },   // m0004_dragon_upper effect
-        { 0, 0x100CC, 0x000009A9, 0x0000005E },   // m0004_dragon_upper effect
-        { 0, 0x101E5, 0x00000A03, 0x0000005E },   // m0004_dragon_upper effect
-        { 0, 0x101F9, 0x000009A9, 0x0000005E },   // m0004_dragon_upper effect
-        { 0, 0x10312, 0x00000A03, 0x0000005E },   // m0004_dragon_upper effect
-        { 0, 0x10326, 0x000009A9, 0x0000005E },   // m0004_dragon_upper effect
-        { 0, 0x1073A, 0x00000A9D, 0x0000005E },   // m0004_dragon_upper effect
-        { 0, 0x10762, 0x000009A9, 0x0000005E },   // m0004_dragon_upper effect
-        { 0, 0x10ADE, 0x00000BE0, 0x0000005E },   // m0004_dragon_upper effect switch
-        { 0, 0x10AF2, 0x00000C3C, 0x0000005E },   // m0004_dragon_upper effect switch
-        { 0, 0x1127A, 0x00000230, 0x0000005E },   // m0004_dragon_upper voice
-        { 0, 0x113D3, 0x00000230, 0x0000005E },   // m0004_dragon_upper voice
-        { 0, 0x1140F, 0x00000DEA, 0x0000005E },   // m0004_dragon_upper effect
-        { 0, 0x11423, 0x00000E44, 0x0000005E },   // m0004_dragon_upper effect
-        { 0, 0x11437, 0x000003E6, 0x0000005E },   // m0004_dragon_upper effect
-        { 0, 0x11473, 0x00000E9E, 0x0000005E },   // m0004_dragon_upper effect
-        { 0, 0x11487, 0x00000006, 0x0000005E },   // m0004_dragon_upper voice
-        { 0, 0x1149B, 0x00000EF8, 0x0000005E },   // m0004_dragon_upper effect
-        { 0, 0x11590, 0x00000F57, 0x0000005E },   // m0004_dragon_upper effect
-        { 0, 0x115A4, 0x00000230, 0x0000005E },   // m0004_dragon_upper voice
-        { 0, 0x115B8, 0x00000A9D, 0x0000005E },   // m0004_dragon_upper effect
-        { 0, 0x115F4, 0x00000E44, 0x0000005E },   // m0004_dragon_upper effect
-        { 0, 0x11608, 0x000003E6, 0x0000005E },   // m0004_dragon_upper effect
-        { 0, 0x11630, 0x000009A9, 0x0000005E },   // m0004_dragon_upper effect
-        { 0, 0x11644, 0x00000E9E, 0x0000005E },   // m0004_dragon_upper effect
-        { 0, 0x11658, 0x00000EF8, 0x0000005E },   // m0004_dragon_upper effect
-        { 0, 0x11680, 0x00000006, 0x0000005E },   // m0004_dragon_upper voice
-        { 0, 0x11761, 0x00000F57, 0x0000005E },   // m0004_dragon_upper effect
-        { 0, 0x11775, 0x00000F57, 0x0000005E },   // m0004_dragon_upper effect
-        { 0, 0x1179D, 0x00000A9D, 0x0000005E },   // m0004_dragon_upper effect
-        { 0, 0x11815, 0x000009A9, 0x0000005E },   // m0004_dragon_upper effect
-        { 0, 0x1225B, 0x00001074, 0x0000005E },   // m0004_dragon_upper voice
-        { 0, 0x12350, 0x000010CD, 0x0000005E },   // m0004_dragon_upper voice
-        { 0, 0x1246D, 0x000005E2, 0x0000005E },   // m0004_dragon_upper voice
-        { 0, 0x124A9, 0x000010EB, 0x0000005E },   // m0004_dragon_upper camera shake
-        { 0, 0x124BD, 0x0000082D, 0x0000005E },   // m0004_dragon_upper rumble
-        { 0, 0x124D1, 0x0000083F, 0x0000005E },   // m0004_dragon_upper blur
-        { 0, 0x124E5, 0x000010FA, 0x0000005E },   // m0004_dragon_upper effect
-        { 0, 0x124F9, 0x00001154, 0x0000005E },   // m0004_dragon_upper effect
-        { 0, 0x1250D, 0x000011AE, 0x0000005E },   // m0004_dragon_upper effect
-        { 0, 0x12521, 0x00001208, 0x0000005E },   // m0004_dragon_upper effect
-        { 0, 0x12652, 0x00000940, 0x0000005E },   // m0004_dragon_upper effect
-        { 0, 0x1290D, 0x0000013C, 0x0000005E },   // m0004_dragon_upper voice
-        { 0, 0x12A7E, 0x0000013C, 0x0000005E },   // m0004_dragon_upper voice
-        { 0, 0x13DF5, 0x00000F57, 0x0000005E },   // m0004_dragon_upper effect
-        { 0, 0x13E45, 0x00000A9D, 0x0000005E },   // m0004_dragon_upper effect
-        { 0, 0x13E59, 0x000009A9, 0x0000005E },   // m0004_dragon_upper effect
-        { 0, 0x1441C, 0x000006B1, 0x0000005E },   // m0004_dragon_upper effect switch
-        { 0, 0x145B6, 0x00000F57, 0x0000005E },   // m0004_dragon_upper effect
-        { 0, 0x1472F, 0x00001345, 0x0000005E },   // m0004_dragon_upper camera shake
-        { 0, 0x14743, 0x00001354, 0x0000005E },   // m0004_dragon_upper effect
-        { 0, 0x14757, 0x000013AE, 0x0000005E },   // m0004_dragon_upper effect
-        { 0, 0x1476B, 0x00001408, 0x0000005E },   // m0004_dragon_upper effect
-        { 0, 0x1477F, 0x00001462, 0x0000005E },   // m0004_dragon_upper effect
-        { 0, 0x147A7, 0x000014BC, 0x0000005E },   // m0004_dragon_upper effect
-        { 0, 0x147BB, 0x00001516, 0x0000005E },   // m0004_dragon_upper effect
-        { 0, 0x147CF, 0x00001345, 0x0000005E },   // m0004_dragon_upper camera shake
-        { 0, 0x147F7, 0x00001570, 0x0000005E },   // m0004_dragon_upper effect
-        { 0, 0x1480B, 0x000015CA, 0x0000005E },   // m0004_dragon_upper effect
-        { 0, 0x1481F, 0x00001345, 0x0000005E },   // m0004_dragon_upper camera shake
-        { 0, 0x14900, 0x000002B6, 0x0000005E },   // m0004_dragon_upper voice
-        { 0, 0x149E1, 0x000002B6, 0x0000005E },   // m0004_dragon_upper voice
-        { 0, 0x14D74, 0x000016D5, 0x0000005E },   // m0004_dragon_upper effect switch
-        { 0, 0x14D88, 0x00001731, 0x0000005E },   // m0004_dragon_upper effect switch
-        { 0, 0x14D9C, 0x0000178D, 0x0000005E },   // m0004_dragon_upper effect switch
-        { 0, 0x14DB0, 0x000017E9, 0x0000005E },   // m0004_dragon_upper effect switch
-        { 0, 0x14F81, 0x0000070D, 0x0000005E },   // m0004_dragon_upper effect switch
-        { 0, 0x14F95, 0x00000769, 0x0000005E },   // m0004_dragon_upper effect switch
-        { 0, 0x1517A, 0x000016D5, 0x0000005E },   // m0004_dragon_upper effect switch
-        { 0, 0x1518E, 0x00001731, 0x0000005E },   // m0004_dragon_upper effect switch
-        { 0, 0x151A2, 0x0000178D, 0x0000005E },   // m0004_dragon_upper effect switch
-        { 0, 0x151B6, 0x000017E9, 0x0000005E },   // m0004_dragon_upper effect switch
-        { 0, 0x15387, 0x0000070D, 0x0000005E },   // m0004_dragon_upper effect switch
-        { 0, 0x1539B, 0x00000769, 0x0000005E },   // m0004_dragon_upper effect switch
-        { 0, 0x15580, 0x000016D5, 0x0000005E },   // m0004_dragon_upper effect switch
-        { 0, 0x15594, 0x00001731, 0x0000005E },   // m0004_dragon_upper effect switch
-        { 0, 0x155A8, 0x0000178D, 0x0000005E },   // m0004_dragon_upper effect switch
-        { 0, 0x155BC, 0x000017E9, 0x0000005E },   // m0004_dragon_upper effect switch
-        { 0, 0x1578D, 0x0000070D, 0x0000005E },   // m0004_dragon_upper effect switch
-        { 0, 0x157A1, 0x00000769, 0x0000005E },   // m0004_dragon_upper effect switch
-        { 0, 0x15986, 0x000016D5, 0x0000005E },   // m0004_dragon_upper effect switch
-        { 0, 0x1599A, 0x00001731, 0x0000005E },   // m0004_dragon_upper effect switch
-        { 0, 0x159AE, 0x0000178D, 0x0000005E },   // m0004_dragon_upper effect switch
-        { 0, 0x159C2, 0x000017E9, 0x0000005E },   // m0004_dragon_upper effect switch
-        { 0, 0x15B93, 0x0000070D, 0x0000005E },   // m0004_dragon_upper effect switch
-        { 0, 0x15BA7, 0x00000769, 0x0000005E },   // m0004_dragon_upper effect switch
-        { 0, 0x15D68, 0x000016D5, 0x0000005E },   // m0004_dragon_upper effect switch
-        { 0, 0x15D7C, 0x00001731, 0x0000005E },   // m0004_dragon_upper effect switch
-        { 0, 0x15D90, 0x0000178D, 0x0000005E },   // m0004_dragon_upper effect switch
-        { 0, 0x15DA4, 0x000017E9, 0x0000005E },   // m0004_dragon_upper effect switch
-        { 0, 0x15F75, 0x0000070D, 0x0000005E },   // m0004_dragon_upper effect switch
-        { 0, 0x15F89, 0x00000769, 0x0000005E },   // m0004_dragon_upper effect switch
-        { 0, 0x1614A, 0x000016D5, 0x0000005E },   // m0004_dragon_upper effect switch
-        { 0, 0x1615E, 0x00001731, 0x0000005E },   // m0004_dragon_upper effect switch
-        { 0, 0x16172, 0x0000178D, 0x0000005E },   // m0004_dragon_upper effect switch
-        { 0, 0x16186, 0x000017E9, 0x0000005E },   // m0004_dragon_upper effect switch
-        { 0, 0x16357, 0x0000070D, 0x0000005E },   // m0004_dragon_upper effect switch
-        { 0, 0x1636B, 0x00000769, 0x0000005E },   // m0004_dragon_upper effect switch
-        { 0, 0x1652C, 0x000016D5, 0x0000005E },   // m0004_dragon_upper effect switch
-        { 0, 0x16540, 0x00001731, 0x0000005E },   // m0004_dragon_upper effect switch
-        { 0, 0x16554, 0x0000178D, 0x0000005E },   // m0004_dragon_upper effect switch
-        { 0, 0x16568, 0x000017E9, 0x0000005E },   // m0004_dragon_upper effect switch
-        { 0, 0x16739, 0x0000070D, 0x0000005E },   // m0004_dragon_upper effect switch
-        { 0, 0x1674D, 0x00000769, 0x0000005E },   // m0004_dragon_upper effect switch
-        { 0, 0x1690E, 0x000016D5, 0x0000005E },   // m0004_dragon_upper effect switch
-        { 0, 0x16922, 0x00001731, 0x0000005E },   // m0004_dragon_upper effect switch
-        { 0, 0x16936, 0x0000178D, 0x0000005E },   // m0004_dragon_upper effect switch
-        { 0, 0x1694A, 0x000017E9, 0x0000005E },   // m0004_dragon_upper effect switch
-        { 0, 0x16B1B, 0x0000070D, 0x0000005E },   // m0004_dragon_upper effect switch
-        { 0, 0x16B2F, 0x00000769, 0x0000005E },   // m0004_dragon_upper effect switch
-        { 0, 0x16CF0, 0x000016D5, 0x0000005E },   // m0004_dragon_upper effect switch
-        { 0, 0x16D04, 0x00001731, 0x0000005E },   // m0004_dragon_upper effect switch
-        { 0, 0x16D18, 0x0000178D, 0x0000005E },   // m0004_dragon_upper effect switch
-        { 0, 0x16D2C, 0x000017E9, 0x0000005E },   // m0004_dragon_upper effect switch
-        { 0, 0x16EFD, 0x0000070D, 0x0000005E },   // m0004_dragon_upper effect switch
-        { 0, 0x16F11, 0x00000769, 0x0000005E },   // m0004_dragon_upper effect switch
-        { 0, 0x177F8, 0x00001845, 0x0000005E },   // m0004_dragon_upper camera shake
-        { 0, 0x1780C, 0x00001854, 0x0000005E },   // m0004_dragon_upper rumble
-        { 0, 0x1815C, 0x00000A03, 0x0000005E },   // m0004_dragon_upper effect
-        { 0, 0x18170, 0x000009A9, 0x0000005E },   // m0004_dragon_upper effect
-        { 0, 0x1842A, 0x00000A9D, 0x0000005E },   // m0004_dragon_upper effect
-        { 0, 0x1843E, 0x000009A9, 0x0000005E },   // m0004_dragon_upper effect
-        { 0, 0x185EF, 0x00000A03, 0x0000005E },   // m0004_dragon_upper effect
-        { 0, 0x18603, 0x000009A9, 0x0000005E },   // m0004_dragon_upper effect
-        { 0, 0x188BD, 0x00000A9D, 0x0000005E },   // m0004_dragon_upper effect
-        { 0, 0x188D1, 0x000009A9, 0x0000005E },   // m0004_dragon_upper effect
-        { 0, 0x18ED3, 0x000007C5, 0x0000005E },   // m0004_dragon_upper voice
-        { 0, 0x190ED, 0x000007C5, 0x0000005E },   // m0004_dragon_upper voice
-        { 0, 0x19307, 0x000007C5, 0x0000005E },   // m0004_dragon_upper voice
-        { 0, 0x19521, 0x000007C5, 0x0000005E },   // m0004_dragon_upper voice
-        { 0, 0x1973B, 0x000007C5, 0x0000005E },   // m0004_dragon_upper voice
-        { 0, 0x19969, 0x000007C5, 0x0000005E },   // m0004_dragon_upper voice
-        { 0, 0x19A66, 0x00001BA1, 0x0000005E },   // m0004_dragon_upper effect
-        { 0, 0x19A8E, 0x00001BFB, 0x0000005E },   // m0004_dragon_upper effect
-        { 0, 0x19AB6, 0x00001C55, 0x0000005E },   // m0004_dragon_upper effect
-        { 0, 0x19ACA, 0x00001CAF, 0x0000005E },   // m0004_dragon_upper effect
-        { 0, 0x19ADE, 0x00001D09, 0x0000005E },   // m0004_dragon_upper effect
-        { 0, 0x19AF2, 0x00001D63, 0x0000005E },   // m0004_dragon_upper effect
-        { 0, 0x19C03, 0x00001BA1, 0x0000005E },   // m0004_dragon_upper effect
-        { 0, 0x19C2B, 0x00001BFB, 0x0000005E },   // m0004_dragon_upper effect
-        { 0, 0x19C3F, 0x00001C55, 0x0000005E },   // m0004_dragon_upper effect
-        { 0, 0x19C53, 0x00001CAF, 0x0000005E },   // m0004_dragon_upper effect
-        { 0, 0x19C67, 0x00001D09, 0x0000005E },   // m0004_dragon_upper effect
-        { 0, 0x19C7B, 0x00001D63, 0x0000005E },   // m0004_dragon_upper effect
-        { 0, 0x19D8C, 0x00001BA1, 0x0000005E },   // m0004_dragon_upper effect
-        { 0, 0x19DB4, 0x00001BFB, 0x0000005E },   // m0004_dragon_upper effect
-        { 0, 0x19DC8, 0x00001C55, 0x0000005E },   // m0004_dragon_upper effect
-        { 0, 0x19DDC, 0x00001CAF, 0x0000005E },   // m0004_dragon_upper effect
-        { 0, 0x19DF0, 0x00001D09, 0x0000005E },   // m0004_dragon_upper effect
-        { 0, 0x19E04, 0x00001D63, 0x0000005E },   // m0004_dragon_upper effect
-        { 0, 0x19F15, 0x00001BA1, 0x0000005E },   // m0004_dragon_upper effect
-        { 0, 0x19F29, 0x00001BFB, 0x0000005E },   // m0004_dragon_upper effect
-        { 0, 0x19F51, 0x00001C55, 0x0000005E },   // m0004_dragon_upper effect
-        { 0, 0x19F65, 0x00001D63, 0x0000005E },   // m0004_dragon_upper effect
-        { 0, 0x19F79, 0x00001CAF, 0x0000005E },   // m0004_dragon_upper effect
-        { 0, 0x19F8D, 0x00001D09, 0x0000005E },   // m0004_dragon_upper effect
-        { 0, 0x1A0B2, 0x00001BA1, 0x0000005E },   // m0004_dragon_upper effect
-        { 0, 0x1A0C6, 0x00001BFB, 0x0000005E },   // m0004_dragon_upper effect
-        { 0, 0x1A0DA, 0x00001C55, 0x0000005E },   // m0004_dragon_upper effect
-        { 0, 0x1A0EE, 0x00001D63, 0x0000005E },   // m0004_dragon_upper effect
-        { 0, 0x1A102, 0x00001CAF, 0x0000005E },   // m0004_dragon_upper effect
-        { 0, 0x1A116, 0x00001D09, 0x0000005E },   // m0004_dragon_upper effect
-        { 0, 0x1A23B, 0x00001BA1, 0x0000005E },   // m0004_dragon_upper effect
-        { 0, 0x1A24F, 0x00001BFB, 0x0000005E },   // m0004_dragon_upper effect
-        { 0, 0x1A263, 0x00001C55, 0x0000005E },   // m0004_dragon_upper effect
-        { 0, 0x1A277, 0x00001D63, 0x0000005E },   // m0004_dragon_upper effect
-        { 0, 0x1A28B, 0x00001CAF, 0x0000005E },   // m0004_dragon_upper effect
-        { 0, 0x1A29F, 0x00001D09, 0x0000005E },   // m0004_dragon_upper effect
-        { 0, 0x1A3B0, 0x00001BA1, 0x0000005E },   // m0004_dragon_upper effect
-        { 0, 0x1A3C4, 0x00001BFB, 0x0000005E },   // m0004_dragon_upper effect
-        { 0, 0x1A3EC, 0x00001C55, 0x0000005E },   // m0004_dragon_upper effect
-        { 0, 0x1A400, 0x00001D63, 0x0000005E },   // m0004_dragon_upper effect
-        { 0, 0x1A414, 0x00001CAF, 0x0000005E },   // m0004_dragon_upper effect
-        { 0, 0x1A428, 0x00001D09, 0x0000005E },   // m0004_dragon_upper effect
-        { 0, 0x1A54D, 0x00001BA1, 0x0000005E },   // m0004_dragon_upper effect
-        { 0, 0x1A561, 0x00001BFB, 0x0000005E },   // m0004_dragon_upper effect
-        { 0, 0x1A575, 0x00001C55, 0x0000005E },   // m0004_dragon_upper effect
-        { 0, 0x1A589, 0x00001D63, 0x0000005E },   // m0004_dragon_upper effect
-        { 0, 0x1A59D, 0x00001CAF, 0x0000005E },   // m0004_dragon_upper effect
-        { 0, 0x1A5B1, 0x00001D09, 0x0000005E },   // m0004_dragon_upper effect
-        { 0, 0x1A6D6, 0x00001BA1, 0x0000005E },   // m0004_dragon_upper effect
-        { 0, 0x1A6EA, 0x00001BFB, 0x0000005E },   // m0004_dragon_upper effect
-        { 0, 0x1A6FE, 0x00001C55, 0x0000005E },   // m0004_dragon_upper effect
-        { 0, 0x1A712, 0x00001D63, 0x0000005E },   // m0004_dragon_upper effect
-        { 0, 0x1A726, 0x00001CAF, 0x0000005E },   // m0004_dragon_upper effect
-        { 0, 0x1A73A, 0x00001D09, 0x0000005E },   // m0004_dragon_upper effect
-        { 0, 0x1A83F, 0x00001BA1, 0x0000005E },   // m0004_dragon_upper effect
-        { 0, 0x1A853, 0x00001BFB, 0x0000005E },   // m0004_dragon_upper effect
-        { 0, 0x1A87B, 0x00001C55, 0x0000005E },   // m0004_dragon_upper effect
-        { 0, 0x1A88F, 0x00001D63, 0x0000005E },   // m0004_dragon_upper effect
-        { 0, 0x1A8A3, 0x00001CAF, 0x0000005E },   // m0004_dragon_upper effect
-        { 0, 0x1A8B7, 0x00001D09, 0x0000005E },   // m0004_dragon_upper effect
-        { 0, 0x1A9A8, 0x00001BA1, 0x0000005E },   // m0004_dragon_upper effect
-        { 0, 0x1A9BC, 0x00001BFB, 0x0000005E },   // m0004_dragon_upper effect
-        { 0, 0x1A9E4, 0x00001C55, 0x0000005E },   // m0004_dragon_upper effect
-        { 0, 0x1A9F8, 0x00001D63, 0x0000005E },   // m0004_dragon_upper effect
-        { 0, 0x1AA0C, 0x00001CAF, 0x0000005E },   // m0004_dragon_upper effect
-        { 0, 0x1AA20, 0x00001D09, 0x0000005E },   // m0004_dragon_upper effect
-        { 0, 0x1AB01, 0x00000A9D, 0x0000005E },   // m0004_dragon_upper effect
-        { 0, 0x1AB15, 0x000009A9, 0x0000005E },   // m0004_dragon_upper effect
-        { 0, 0x1ADE4, 0x00001DC9, 0x0000005E },   // m0004_dragon_upper effect
-        { 0, 0x1AE0C, 0x00001E70, 0x0000005E },   // m0004_dragon_upper voice
-        { 0, 0x1B0A2, 0x00001DC9, 0x0000005E },   // m0004_dragon_upper effect
-        { 0, 0x1B0CA, 0x00001E70, 0x0000005E },   // m0004_dragon_upper voice
-        { 0, 0x1B22B, 0x00001F22, 0x0000005E },   // m0004_dragon_upper effect
-        { 0, 0x1B253, 0x00001E70, 0x0000005E },   // m0004_dragon_upper voice
-        { 0, 0x1B519, 0x00001DC9, 0x0000005E },   // m0004_dragon_upper effect
-        { 0, 0x1B541, 0x00001E70, 0x0000005E },   // m0004_dragon_upper voice
-        { 0, 0x1B70A, 0x00001F22, 0x0000005E },   // m0004_dragon_upper effect
-        { 0, 0x1B732, 0x00001E70, 0x0000005E },   // m0004_dragon_upper voice
-        { 0, 0x1BBDF, 0x00000006, 0x0000005E },   // m0004_dragon_upper voice
-        { 0, 0x1BCE4, 0x00000006, 0x0000005E },   // m0004_dragon_upper voice
-        { 0, 0x1C151, 0x000002B6, 0x0000005E },   // m0004_dragon_upper voice
-        { 0, 0x1C232, 0x000002B6, 0x0000005E },   // m0004_dragon_upper voice
-        { 0, 0x1C34B, 0x0000201E, 0x0000005E },   // m0004_dragon_upper effect
-        { 0, 0x1C35F, 0x000020D2, 0x0000005E },   // m0004_dragon_upper effect switch
-        { 0, 0x1C387, 0x00002078, 0x0000005E },   // m0004_dragon_upper effect
-        { 0, 0x1C4A0, 0x00000006, 0x0000005E },   // m0004_dragon_upper voice
-        { 0, 0x1C4B4, 0x0000201E, 0x0000005E },   // m0004_dragon_upper effect
-        { 0, 0x1C4C8, 0x000020D2, 0x0000005E },   // m0004_dragon_upper effect switch
-        { 0, 0x1C4F0, 0x00002078, 0x0000005E },   // m0004_dragon_upper effect
-        { 0, 0x1C609, 0x00000006, 0x0000005E },   // m0004_dragon_upper voice
-        { 0, 0x1C61D, 0x0000201E, 0x0000005E },   // m0004_dragon_upper effect
-        { 0, 0x1C631, 0x000020D2, 0x0000005E },   // m0004_dragon_upper effect switch
-        { 0, 0x1C659, 0x00002078, 0x0000005E },   // m0004_dragon_upper effect
-        { 0, 0x1CADA, 0x000002B6, 0x0000005E },   // m0004_dragon_upper voice
-        { 0, 0x1CBBB, 0x000002B6, 0x0000005E },   // m0004_dragon_upper voice
-        { 0, 0x1CCB0, 0x000002B6, 0x0000005E },   // m0004_dragon_upper voice
-        { 0, 0x1D62B, 0x000002B6, 0x0000005E },   // m0004_dragon_upper voice
-        { 0, 0x1D70C, 0x000002B6, 0x0000005E },   // m0004_dragon_upper voice
-        { 0, 0x1E242, 0x00000F57, 0x0000005E },   // m0004_dragon_upper effect
-        { 0, 0x1E26A, 0x00000A9D, 0x0000005E },   // m0004_dragon_upper effect
-        { 0, 0x1E27E, 0x000009A9, 0x0000005E },   // m0004_dragon_upper effect
-        { 0, 0x1E727, 0x0000081E, 0x0000005E },   // m0004_dragon_upper camera shake
-        { 0, 0x1E73B, 0x0000082D, 0x0000005E },   // m0004_dragon_upper rumble
-        { 0, 0x1E74F, 0x0000081E, 0x0000005E },   // m0004_dragon_upper camera shake
-        { 0, 0x1E763, 0x0000082D, 0x0000005E },   // m0004_dragon_upper rumble
-        { 0, 0x1E777, 0x0000083F, 0x0000005E },   // m0004_dragon_upper blur
-        { 0, 0x1E79F, 0x0000081E, 0x0000005E },   // m0004_dragon_upper camera shake
-        { 0, 0x1E7B3, 0x00000836, 0x0000005E },   // m0004_dragon_upper rumble
+        { 0, 0x0A39F, 0x000005E2, 0x0000005E },   // m0004_dragon_upper voice
+        { 0, 0x0A5B4, 0x000005E2, 0x0000005E },   // m0004_dragon_upper voice
+        { 0, 0x0A972, 0x000005E2, 0x0000005E },   // m0004_dragon_upper voice
+        { 0, 0x0AB87, 0x000005E2, 0x0000005E },   // m0004_dragon_upper voice
+        { 0, 0x0AD48, 0x000006B1, 0x0000005E },   // m0004_dragon_upper effect switch
+        { 0, 0x0AEE1, 0x0000013C, 0x0000005E },   // m0004_dragon_upper voice
+        { 0, 0x0B07A, 0x0000013C, 0x0000005E },   // m0004_dragon_upper voice
+        { 0, 0x0B213, 0x000006B1, 0x0000005E },   // m0004_dragon_upper effect switch
+        { 0, 0x0B3AC, 0x0000013C, 0x0000005E },   // m0004_dragon_upper voice
+        { 0, 0x0B545, 0x0000013C, 0x0000005E },   // m0004_dragon_upper voice
+        { 0, 0x0B6DE, 0x000006B1, 0x0000005E },   // m0004_dragon_upper effect switch
+        { 0, 0x0B877, 0x0000070D, 0x0000005E },   // m0004_dragon_upper effect switch
+        { 0, 0x0B88B, 0x00000769, 0x0000005E },   // m0004_dragon_upper effect switch
+        { 0, 0x0B89F, 0x000007C5, 0x0000005E },   // m0004_dragon_upper voice
+        { 0, 0x0BA4C, 0x000007C5, 0x0000005E },   // m0004_dragon_upper voice
+        { 0, 0x0BC0D, 0x000006B1, 0x0000005E },   // m0004_dragon_upper effect switch
+        { 0, 0x0BDA6, 0x0000013C, 0x0000005E },   // m0004_dragon_upper voice
+        { 0, 0x0BF53, 0x0000013C, 0x0000005E },   // m0004_dragon_upper voice
+        { 0, 0x0C1F9, 0x0000013C, 0x0000005E },   // m0004_dragon_upper voice
+        { 0, 0x0C36A, 0x0000013C, 0x0000005E },   // m0004_dragon_upper voice
+        { 0, 0x0C4AF, 0x0000081E, 0x0000005E },   // m0004_dragon_upper camera shake
+        { 0, 0x0C4C3, 0x0000082D, 0x0000005E },   // m0004_dragon_upper rumble
+        { 0, 0x0C4D7, 0x0000081E, 0x0000005E },   // m0004_dragon_upper camera shake
+        { 0, 0x0C4EB, 0x0000082D, 0x0000005E },   // m0004_dragon_upper rumble
+        { 0, 0x0C4FF, 0x0000083F, 0x0000005E },   // m0004_dragon_upper blur
+        { 0, 0x0C527, 0x0000081E, 0x0000005E },   // m0004_dragon_upper camera shake
+        { 0, 0x0C53B, 0x00000836, 0x0000005E },   // m0004_dragon_upper rumble
+        { 0, 0x0C658, 0x000005E2, 0x0000005E },   // m0004_dragon_upper voice
+        { 0, 0x0C680, 0x0000081E, 0x0000005E },   // m0004_dragon_upper camera shake
+        { 0, 0x0C694, 0x0000082D, 0x0000005E },   // m0004_dragon_upper rumble
+        { 0, 0x0C6A8, 0x0000081E, 0x0000005E },   // m0004_dragon_upper camera shake
+        { 0, 0x0C6BC, 0x0000082D, 0x0000005E },   // m0004_dragon_upper rumble
+        { 0, 0x0C6D0, 0x0000083F, 0x0000005E },   // m0004_dragon_upper blur
+        { 0, 0x0C6E4, 0x0000088C, 0x0000005E },   // m0004_dragon_upper effect
+        { 0, 0x0C6F8, 0x000008E6, 0x0000005E },   // m0004_dragon_upper effect
+        { 0, 0x0C720, 0x0000081E, 0x0000005E },   // m0004_dragon_upper camera shake
+        { 0, 0x0C734, 0x00000836, 0x0000005E },   // m0004_dragon_upper rumble
+        { 0, 0x0C9DA, 0x000002B6, 0x0000005E },   // m0004_dragon_upper voice
+        { 0, 0x0CB8B, 0x000002D8, 0x0000005E },   // m0004_dragon_upper effect
+        { 0, 0x0CB9F, 0x00000332, 0x0000005E },   // m0004_dragon_upper effect
+        { 0, 0x0CBC7, 0x000002B6, 0x0000005E },   // m0004_dragon_upper voice
+        { 0, 0x0CBDB, 0x000003E6, 0x0000005E },   // m0004_dragon_upper effect
+        { 0, 0x0CBEF, 0x000002D8, 0x0000005E },   // m0004_dragon_upper effect
+        { 0, 0x0CC03, 0x00000332, 0x0000005E },   // m0004_dragon_upper effect
+        { 0, 0x0CC17, 0x000003E6, 0x0000005E },   // m0004_dragon_upper effect
+        { 0, 0x0CC2B, 0x00000440, 0x0000005E },   // m0004_dragon_upper effect
+        { 0, 0x0CC3F, 0x000003E6, 0x0000005E },   // m0004_dragon_upper effect
+        { 0, 0x0CC53, 0x000002D8, 0x0000005E },   // m0004_dragon_upper effect
+        { 0, 0x0CC67, 0x00000332, 0x0000005E },   // m0004_dragon_upper effect
+        { 0, 0x0CC7B, 0x000003E6, 0x0000005E },   // m0004_dragon_upper effect
+        { 0, 0x0CE2C, 0x00000940, 0x0000005E },   // m0004_dragon_upper effect
+        { 0, 0x0CE54, 0x000002B6, 0x0000005E },   // m0004_dragon_upper voice
+        { 0, 0x0CE68, 0x00000940, 0x0000005E },   // m0004_dragon_upper effect
+        { 0, 0x0CE7C, 0x00000940, 0x0000005E },   // m0004_dragon_upper effect
+        { 0, 0x0CE90, 0x00000940, 0x0000005E },   // m0004_dragon_upper effect
+        { 0, 0x0D055, 0x000002B6, 0x0000005E },   // m0004_dragon_upper voice
+        { 0, 0x0D21A, 0x000002B6, 0x0000005E },   // m0004_dragon_upper voice
+        { 0, 0x0D3DF, 0x000002B6, 0x0000005E },   // m0004_dragon_upper voice
+        { 0, 0x0D51C, 0x0000081E, 0x0000005E },   // m0004_dragon_upper camera shake
+        { 0, 0x0D530, 0x0000082D, 0x0000005E },   // m0004_dragon_upper rumble
+        { 0, 0x0D544, 0x0000081E, 0x0000005E },   // m0004_dragon_upper camera shake
+        { 0, 0x0D558, 0x0000082D, 0x0000005E },   // m0004_dragon_upper rumble
+        { 0, 0x0D56C, 0x0000083F, 0x0000005E },   // m0004_dragon_upper blur
+        { 0, 0x0D594, 0x0000081E, 0x0000005E },   // m0004_dragon_upper camera shake
+        { 0, 0x0D5A8, 0x00000836, 0x0000005E },   // m0004_dragon_upper rumble
+        { 0, 0x0D74D, 0x000005E2, 0x0000005E },   // m0004_dragon_upper voice
+        { 0, 0x0D775, 0x0000081E, 0x0000005E },   // m0004_dragon_upper camera shake
+        { 0, 0x0D789, 0x0000082D, 0x0000005E },   // m0004_dragon_upper rumble
+        { 0, 0x0D79D, 0x0000081E, 0x0000005E },   // m0004_dragon_upper camera shake
+        { 0, 0x0D7B1, 0x0000082D, 0x0000005E },   // m0004_dragon_upper rumble
+        { 0, 0x0D7C5, 0x0000083F, 0x0000005E },   // m0004_dragon_upper blur
+        { 0, 0x0D7D9, 0x0000088C, 0x0000005E },   // m0004_dragon_upper effect
+        { 0, 0x0D7ED, 0x000008E6, 0x0000005E },   // m0004_dragon_upper effect
+        { 0, 0x0D815, 0x0000081E, 0x0000005E },   // m0004_dragon_upper camera shake
+        { 0, 0x0D829, 0x00000836, 0x0000005E },   // m0004_dragon_upper rumble
+        { 0, 0x0DA83, 0x00000A03, 0x0000005E },   // m0004_dragon_upper effect
+        { 0, 0x0DA97, 0x000009A9, 0x0000005E },   // m0004_dragon_upper effect
+        { 0, 0x0DBB0, 0x00000A03, 0x0000005E },   // m0004_dragon_upper effect
+        { 0, 0x0DBC4, 0x000009A9, 0x0000005E },   // m0004_dragon_upper effect
+        { 0, 0x0DCDD, 0x00000A03, 0x0000005E },   // m0004_dragon_upper effect
+        { 0, 0x0DCF1, 0x000009A9, 0x0000005E },   // m0004_dragon_upper effect
+        { 0, 0x0E0F1, 0x00000A9D, 0x0000005E },   // m0004_dragon_upper effect
+        { 0, 0x0E119, 0x000009A9, 0x0000005E },   // m0004_dragon_upper effect
+        { 0, 0x0E21E, 0x00000A9D, 0x0000005E },   // m0004_dragon_upper effect
+        { 0, 0x0E246, 0x000009A9, 0x0000005E },   // m0004_dragon_upper effect
+        { 0, 0x0E34B, 0x00000A9D, 0x0000005E },   // m0004_dragon_upper effect
+        { 0, 0x0E373, 0x000009A9, 0x0000005E },   // m0004_dragon_upper effect
+        { 0, 0x0E464, 0x00000A03, 0x0000005E },   // m0004_dragon_upper effect
+        { 0, 0x0E478, 0x000009A9, 0x0000005E },   // m0004_dragon_upper effect
+        { 0, 0x0E591, 0x00000A03, 0x0000005E },   // m0004_dragon_upper effect
+        { 0, 0x0E5A5, 0x000009A9, 0x0000005E },   // m0004_dragon_upper effect
+        { 0, 0x0E6BE, 0x00000A03, 0x0000005E },   // m0004_dragon_upper effect
+        { 0, 0x0E6D2, 0x000009A9, 0x0000005E },   // m0004_dragon_upper effect
+        { 0, 0x0EAE6, 0x00000A9D, 0x0000005E },   // m0004_dragon_upper effect
+        { 0, 0x0EB0E, 0x000009A9, 0x0000005E },   // m0004_dragon_upper effect
+        { 0, 0x0EC27, 0x000007C5, 0x0000005E },   // m0004_dragon_upper voice
+        { 0, 0x0EC3B, 0x00000A9D, 0x0000005E },   // m0004_dragon_upper effect
+        { 0, 0x0EC63, 0x000009A9, 0x0000005E },   // m0004_dragon_upper effect
+        { 0, 0x0ED7C, 0x000007C5, 0x0000005E },   // m0004_dragon_upper voice
+        { 0, 0x0ED90, 0x00000A9D, 0x0000005E },   // m0004_dragon_upper effect
+        { 0, 0x0EDB8, 0x000009A9, 0x0000005E },   // m0004_dragon_upper effect
+        { 0, 0x0EEA9, 0x00000A03, 0x0000005E },   // m0004_dragon_upper effect
+        { 0, 0x0EEBD, 0x000009A9, 0x0000005E },   // m0004_dragon_upper effect
+        { 0, 0x0EFD6, 0x00000A03, 0x0000005E },   // m0004_dragon_upper effect
+        { 0, 0x0EFEA, 0x000009A9, 0x0000005E },   // m0004_dragon_upper effect
+        { 0, 0x0F103, 0x00000A03, 0x0000005E },   // m0004_dragon_upper effect
+        { 0, 0x0F117, 0x000009A9, 0x0000005E },   // m0004_dragon_upper effect
+        { 0, 0x0F52B, 0x00000A9D, 0x0000005E },   // m0004_dragon_upper effect
+        { 0, 0x0F553, 0x000009A9, 0x0000005E },   // m0004_dragon_upper effect
+        { 0, 0x0F66C, 0x000007C5, 0x0000005E },   // m0004_dragon_upper voice
+        { 0, 0x0F694, 0x00000A9D, 0x0000005E },   // m0004_dragon_upper effect
+        { 0, 0x0F6D0, 0x000009A9, 0x0000005E },   // m0004_dragon_upper effect
+        { 0, 0x0F7E9, 0x00000A9D, 0x0000005E },   // m0004_dragon_upper effect
+        { 0, 0x0F811, 0x000009A9, 0x0000005E },   // m0004_dragon_upper effect
+        { 0, 0x0F9BF, 0x00000A9D, 0x0000005E },   // m0004_dragon_upper effect
+        { 0, 0x0F9E7, 0x000009A9, 0x0000005E },   // m0004_dragon_upper effect
+        { 0, 0x0FAB4, 0x0000013C, 0x0000005E },   // m0004_dragon_upper voice
+        { 0, 0x0FB81, 0x0000013C, 0x0000005E },   // m0004_dragon_upper voice
+        { 0, 0x0FC4E, 0x0000013C, 0x0000005E },   // m0004_dragon_upper voice
+        { 0, 0x0FF46, 0x00000BAE, 0x0000005E },   // m0004_dragon_upper voice
+        { 0, 0x10118, 0x00000A03, 0x0000005E },   // m0004_dragon_upper effect
+        { 0, 0x1012C, 0x000009A9, 0x0000005E },   // m0004_dragon_upper effect
+        { 0, 0x10245, 0x00000A03, 0x0000005E },   // m0004_dragon_upper effect
+        { 0, 0x10259, 0x000009A9, 0x0000005E },   // m0004_dragon_upper effect
+        { 0, 0x10372, 0x00000A03, 0x0000005E },   // m0004_dragon_upper effect
+        { 0, 0x10386, 0x000009A9, 0x0000005E },   // m0004_dragon_upper effect
+        { 0, 0x1079A, 0x00000A9D, 0x0000005E },   // m0004_dragon_upper effect
+        { 0, 0x107C2, 0x000009A9, 0x0000005E },   // m0004_dragon_upper effect
+        { 0, 0x10B3E, 0x00000BE0, 0x0000005E },   // m0004_dragon_upper effect switch
+        { 0, 0x10B52, 0x00000C3C, 0x0000005E },   // m0004_dragon_upper effect switch
+        { 0, 0x112DA, 0x00000230, 0x0000005E },   // m0004_dragon_upper voice
+        { 0, 0x11433, 0x00000230, 0x0000005E },   // m0004_dragon_upper voice
+        { 0, 0x1146F, 0x00000DEA, 0x0000005E },   // m0004_dragon_upper effect
+        { 0, 0x11483, 0x00000E44, 0x0000005E },   // m0004_dragon_upper effect
+        { 0, 0x11497, 0x000003E6, 0x0000005E },   // m0004_dragon_upper effect
+        { 0, 0x114D3, 0x00000E9E, 0x0000005E },   // m0004_dragon_upper effect
+        { 0, 0x114E7, 0x00000006, 0x0000005E },   // m0004_dragon_upper voice
+        { 0, 0x114FB, 0x00000EF8, 0x0000005E },   // m0004_dragon_upper effect
+        { 0, 0x115F0, 0x00000F57, 0x0000005E },   // m0004_dragon_upper effect
+        { 0, 0x11604, 0x00000230, 0x0000005E },   // m0004_dragon_upper voice
+        { 0, 0x11618, 0x00000A9D, 0x0000005E },   // m0004_dragon_upper effect
+        { 0, 0x11654, 0x00000E44, 0x0000005E },   // m0004_dragon_upper effect
+        { 0, 0x11668, 0x000003E6, 0x0000005E },   // m0004_dragon_upper effect
+        { 0, 0x11690, 0x000009A9, 0x0000005E },   // m0004_dragon_upper effect
+        { 0, 0x116A4, 0x00000E9E, 0x0000005E },   // m0004_dragon_upper effect
+        { 0, 0x116B8, 0x00000EF8, 0x0000005E },   // m0004_dragon_upper effect
+        { 0, 0x116E0, 0x00000006, 0x0000005E },   // m0004_dragon_upper voice
+        { 0, 0x117C1, 0x00000F57, 0x0000005E },   // m0004_dragon_upper effect
+        { 0, 0x117D5, 0x00000F57, 0x0000005E },   // m0004_dragon_upper effect
+        { 0, 0x117FD, 0x00000A9D, 0x0000005E },   // m0004_dragon_upper effect
+        { 0, 0x11875, 0x000009A9, 0x0000005E },   // m0004_dragon_upper effect
+        { 0, 0x122BB, 0x00001074, 0x0000005E },   // m0004_dragon_upper voice
+        { 0, 0x123B0, 0x000010CD, 0x0000005E },   // m0004_dragon_upper voice
+        { 0, 0x124CD, 0x000005E2, 0x0000005E },   // m0004_dragon_upper voice
+        { 0, 0x12509, 0x000010EB, 0x0000005E },   // m0004_dragon_upper camera shake
+        { 0, 0x1251D, 0x0000082D, 0x0000005E },   // m0004_dragon_upper rumble
+        { 0, 0x12531, 0x0000083F, 0x0000005E },   // m0004_dragon_upper blur
+        { 0, 0x12545, 0x000010FA, 0x0000005E },   // m0004_dragon_upper effect
+        { 0, 0x12559, 0x00001154, 0x0000005E },   // m0004_dragon_upper effect
+        { 0, 0x1256D, 0x000011AE, 0x0000005E },   // m0004_dragon_upper effect
+        { 0, 0x12581, 0x00001208, 0x0000005E },   // m0004_dragon_upper effect
+        { 0, 0x126B2, 0x00000940, 0x0000005E },   // m0004_dragon_upper effect
+        { 0, 0x1296D, 0x0000013C, 0x0000005E },   // m0004_dragon_upper voice
+        { 0, 0x12ADE, 0x0000013C, 0x0000005E },   // m0004_dragon_upper voice
+        { 0, 0x13E55, 0x00000F57, 0x0000005E },   // m0004_dragon_upper effect
+        { 0, 0x13EA5, 0x00000A9D, 0x0000005E },   // m0004_dragon_upper effect
+        { 0, 0x13EB9, 0x000009A9, 0x0000005E },   // m0004_dragon_upper effect
+        { 0, 0x14480, 0x000006B1, 0x0000005E },   // m0004_dragon_upper effect switch
+        { 0, 0x1461A, 0x00000F57, 0x0000005E },   // m0004_dragon_upper effect
+        { 0, 0x14793, 0x00001347, 0x0000005E },   // m0004_dragon_upper camera shake
+        { 0, 0x147A7, 0x00001356, 0x0000005E },   // m0004_dragon_upper effect
+        { 0, 0x147BB, 0x000013B0, 0x0000005E },   // m0004_dragon_upper effect
+        { 0, 0x147CF, 0x0000140A, 0x0000005E },   // m0004_dragon_upper effect
+        { 0, 0x147E3, 0x00001464, 0x0000005E },   // m0004_dragon_upper effect
+        { 0, 0x1480B, 0x000014BE, 0x0000005E },   // m0004_dragon_upper effect
+        { 0, 0x1481F, 0x00001518, 0x0000005E },   // m0004_dragon_upper effect
+        { 0, 0x14833, 0x00001347, 0x0000005E },   // m0004_dragon_upper camera shake
+        { 0, 0x1485B, 0x00001572, 0x0000005E },   // m0004_dragon_upper effect
+        { 0, 0x1486F, 0x000015CC, 0x0000005E },   // m0004_dragon_upper effect
+        { 0, 0x14883, 0x00001347, 0x0000005E },   // m0004_dragon_upper camera shake
+        { 0, 0x14964, 0x000002B6, 0x0000005E },   // m0004_dragon_upper voice
+        { 0, 0x14A45, 0x000002B6, 0x0000005E },   // m0004_dragon_upper voice
+        { 0, 0x14DD8, 0x000016D7, 0x0000005E },   // m0004_dragon_upper effect switch
+        { 0, 0x14DEC, 0x00001733, 0x0000005E },   // m0004_dragon_upper effect switch
+        { 0, 0x14E00, 0x0000178F, 0x0000005E },   // m0004_dragon_upper effect switch
+        { 0, 0x14E14, 0x000017EB, 0x0000005E },   // m0004_dragon_upper effect switch
+        { 0, 0x14FE5, 0x0000070D, 0x0000005E },   // m0004_dragon_upper effect switch
+        { 0, 0x14FF9, 0x00000769, 0x0000005E },   // m0004_dragon_upper effect switch
+        { 0, 0x151DE, 0x000016D7, 0x0000005E },   // m0004_dragon_upper effect switch
+        { 0, 0x151F2, 0x00001733, 0x0000005E },   // m0004_dragon_upper effect switch
+        { 0, 0x15206, 0x0000178F, 0x0000005E },   // m0004_dragon_upper effect switch
+        { 0, 0x1521A, 0x000017EB, 0x0000005E },   // m0004_dragon_upper effect switch
+        { 0, 0x153EB, 0x0000070D, 0x0000005E },   // m0004_dragon_upper effect switch
+        { 0, 0x153FF, 0x00000769, 0x0000005E },   // m0004_dragon_upper effect switch
+        { 0, 0x155E4, 0x000016D7, 0x0000005E },   // m0004_dragon_upper effect switch
+        { 0, 0x155F8, 0x00001733, 0x0000005E },   // m0004_dragon_upper effect switch
+        { 0, 0x1560C, 0x0000178F, 0x0000005E },   // m0004_dragon_upper effect switch
+        { 0, 0x15620, 0x000017EB, 0x0000005E },   // m0004_dragon_upper effect switch
+        { 0, 0x157F1, 0x0000070D, 0x0000005E },   // m0004_dragon_upper effect switch
+        { 0, 0x15805, 0x00000769, 0x0000005E },   // m0004_dragon_upper effect switch
+        { 0, 0x159EA, 0x000016D7, 0x0000005E },   // m0004_dragon_upper effect switch
+        { 0, 0x159FE, 0x00001733, 0x0000005E },   // m0004_dragon_upper effect switch
+        { 0, 0x15A12, 0x0000178F, 0x0000005E },   // m0004_dragon_upper effect switch
+        { 0, 0x15A26, 0x000017EB, 0x0000005E },   // m0004_dragon_upper effect switch
+        { 0, 0x15BF7, 0x0000070D, 0x0000005E },   // m0004_dragon_upper effect switch
+        { 0, 0x15C0B, 0x00000769, 0x0000005E },   // m0004_dragon_upper effect switch
+        { 0, 0x15DCC, 0x000016D7, 0x0000005E },   // m0004_dragon_upper effect switch
+        { 0, 0x15DE0, 0x00001733, 0x0000005E },   // m0004_dragon_upper effect switch
+        { 0, 0x15DF4, 0x0000178F, 0x0000005E },   // m0004_dragon_upper effect switch
+        { 0, 0x15E08, 0x000017EB, 0x0000005E },   // m0004_dragon_upper effect switch
+        { 0, 0x15FD9, 0x0000070D, 0x0000005E },   // m0004_dragon_upper effect switch
+        { 0, 0x15FED, 0x00000769, 0x0000005E },   // m0004_dragon_upper effect switch
+        { 0, 0x161AE, 0x000016D7, 0x0000005E },   // m0004_dragon_upper effect switch
+        { 0, 0x161C2, 0x00001733, 0x0000005E },   // m0004_dragon_upper effect switch
+        { 0, 0x161D6, 0x0000178F, 0x0000005E },   // m0004_dragon_upper effect switch
+        { 0, 0x161EA, 0x000017EB, 0x0000005E },   // m0004_dragon_upper effect switch
+        { 0, 0x163BB, 0x0000070D, 0x0000005E },   // m0004_dragon_upper effect switch
+        { 0, 0x163CF, 0x00000769, 0x0000005E },   // m0004_dragon_upper effect switch
+        { 0, 0x16590, 0x000016D7, 0x0000005E },   // m0004_dragon_upper effect switch
+        { 0, 0x165A4, 0x00001733, 0x0000005E },   // m0004_dragon_upper effect switch
+        { 0, 0x165B8, 0x0000178F, 0x0000005E },   // m0004_dragon_upper effect switch
+        { 0, 0x165CC, 0x000017EB, 0x0000005E },   // m0004_dragon_upper effect switch
+        { 0, 0x1679D, 0x0000070D, 0x0000005E },   // m0004_dragon_upper effect switch
+        { 0, 0x167B1, 0x00000769, 0x0000005E },   // m0004_dragon_upper effect switch
+        { 0, 0x16972, 0x000016D7, 0x0000005E },   // m0004_dragon_upper effect switch
+        { 0, 0x16986, 0x00001733, 0x0000005E },   // m0004_dragon_upper effect switch
+        { 0, 0x1699A, 0x0000178F, 0x0000005E },   // m0004_dragon_upper effect switch
+        { 0, 0x169AE, 0x000017EB, 0x0000005E },   // m0004_dragon_upper effect switch
+        { 0, 0x16B7F, 0x0000070D, 0x0000005E },   // m0004_dragon_upper effect switch
+        { 0, 0x16B93, 0x00000769, 0x0000005E },   // m0004_dragon_upper effect switch
+        { 0, 0x16D54, 0x000016D7, 0x0000005E },   // m0004_dragon_upper effect switch
+        { 0, 0x16D68, 0x00001733, 0x0000005E },   // m0004_dragon_upper effect switch
+        { 0, 0x16D7C, 0x0000178F, 0x0000005E },   // m0004_dragon_upper effect switch
+        { 0, 0x16D90, 0x000017EB, 0x0000005E },   // m0004_dragon_upper effect switch
+        { 0, 0x16F61, 0x0000070D, 0x0000005E },   // m0004_dragon_upper effect switch
+        { 0, 0x16F75, 0x00000769, 0x0000005E },   // m0004_dragon_upper effect switch
+        { 0, 0x17860, 0x00001847, 0x0000005E },   // m0004_dragon_upper camera shake
+        { 0, 0x17874, 0x00001856, 0x0000005E },   // m0004_dragon_upper rumble
+        { 0, 0x181D0, 0x00000A03, 0x0000005E },   // m0004_dragon_upper effect
+        { 0, 0x181E4, 0x000009A9, 0x0000005E },   // m0004_dragon_upper effect
+        { 0, 0x1849E, 0x00000A9D, 0x0000005E },   // m0004_dragon_upper effect
+        { 0, 0x184B2, 0x000009A9, 0x0000005E },   // m0004_dragon_upper effect
+        { 0, 0x18663, 0x00000A03, 0x0000005E },   // m0004_dragon_upper effect
+        { 0, 0x18677, 0x000009A9, 0x0000005E },   // m0004_dragon_upper effect
+        { 0, 0x18931, 0x00000A9D, 0x0000005E },   // m0004_dragon_upper effect
+        { 0, 0x18945, 0x000009A9, 0x0000005E },   // m0004_dragon_upper effect
+        { 0, 0x18F47, 0x000007C5, 0x0000005E },   // m0004_dragon_upper voice
+        { 0, 0x19161, 0x000007C5, 0x0000005E },   // m0004_dragon_upper voice
+        { 0, 0x1937B, 0x000007C5, 0x0000005E },   // m0004_dragon_upper voice
+        { 0, 0x19595, 0x000007C5, 0x0000005E },   // m0004_dragon_upper voice
+        { 0, 0x197AF, 0x000007C5, 0x0000005E },   // m0004_dragon_upper voice
+        { 0, 0x199DD, 0x000007C5, 0x0000005E },   // m0004_dragon_upper voice
+        { 0, 0x19ADA, 0x00001BA3, 0x0000005E },   // m0004_dragon_upper effect
+        { 0, 0x19B02, 0x00001BFD, 0x0000005E },   // m0004_dragon_upper effect
+        { 0, 0x19B2A, 0x00001C57, 0x0000005E },   // m0004_dragon_upper effect
+        { 0, 0x19B3E, 0x00001CB1, 0x0000005E },   // m0004_dragon_upper effect
+        { 0, 0x19B52, 0x00001D0B, 0x0000005E },   // m0004_dragon_upper effect
+        { 0, 0x19B66, 0x00001D65, 0x0000005E },   // m0004_dragon_upper effect
+        { 0, 0x19C77, 0x00001BA3, 0x0000005E },   // m0004_dragon_upper effect
+        { 0, 0x19C9F, 0x00001BFD, 0x0000005E },   // m0004_dragon_upper effect
+        { 0, 0x19CB3, 0x00001C57, 0x0000005E },   // m0004_dragon_upper effect
+        { 0, 0x19CC7, 0x00001CB1, 0x0000005E },   // m0004_dragon_upper effect
+        { 0, 0x19CDB, 0x00001D0B, 0x0000005E },   // m0004_dragon_upper effect
+        { 0, 0x19CEF, 0x00001D65, 0x0000005E },   // m0004_dragon_upper effect
+        { 0, 0x19E00, 0x00001BA3, 0x0000005E },   // m0004_dragon_upper effect
+        { 0, 0x19E28, 0x00001BFD, 0x0000005E },   // m0004_dragon_upper effect
+        { 0, 0x19E3C, 0x00001C57, 0x0000005E },   // m0004_dragon_upper effect
+        { 0, 0x19E50, 0x00001CB1, 0x0000005E },   // m0004_dragon_upper effect
+        { 0, 0x19E64, 0x00001D0B, 0x0000005E },   // m0004_dragon_upper effect
+        { 0, 0x19E78, 0x00001D65, 0x0000005E },   // m0004_dragon_upper effect
+        { 0, 0x19F89, 0x00001BA3, 0x0000005E },   // m0004_dragon_upper effect
+        { 0, 0x19F9D, 0x00001BFD, 0x0000005E },   // m0004_dragon_upper effect
+        { 0, 0x19FC5, 0x00001C57, 0x0000005E },   // m0004_dragon_upper effect
+        { 0, 0x19FD9, 0x00001D65, 0x0000005E },   // m0004_dragon_upper effect
+        { 0, 0x19FED, 0x00001CB1, 0x0000005E },   // m0004_dragon_upper effect
+        { 0, 0x1A001, 0x00001D0B, 0x0000005E },   // m0004_dragon_upper effect
+        { 0, 0x1A126, 0x00001BA3, 0x0000005E },   // m0004_dragon_upper effect
+        { 0, 0x1A13A, 0x00001BFD, 0x0000005E },   // m0004_dragon_upper effect
+        { 0, 0x1A14E, 0x00001C57, 0x0000005E },   // m0004_dragon_upper effect
+        { 0, 0x1A162, 0x00001D65, 0x0000005E },   // m0004_dragon_upper effect
+        { 0, 0x1A176, 0x00001CB1, 0x0000005E },   // m0004_dragon_upper effect
+        { 0, 0x1A18A, 0x00001D0B, 0x0000005E },   // m0004_dragon_upper effect
+        { 0, 0x1A2AF, 0x00001BA3, 0x0000005E },   // m0004_dragon_upper effect
+        { 0, 0x1A2C3, 0x00001BFD, 0x0000005E },   // m0004_dragon_upper effect
+        { 0, 0x1A2D7, 0x00001C57, 0x0000005E },   // m0004_dragon_upper effect
+        { 0, 0x1A2EB, 0x00001D65, 0x0000005E },   // m0004_dragon_upper effect
+        { 0, 0x1A2FF, 0x00001CB1, 0x0000005E },   // m0004_dragon_upper effect
+        { 0, 0x1A313, 0x00001D0B, 0x0000005E },   // m0004_dragon_upper effect
+        { 0, 0x1A424, 0x00001BA3, 0x0000005E },   // m0004_dragon_upper effect
+        { 0, 0x1A438, 0x00001BFD, 0x0000005E },   // m0004_dragon_upper effect
+        { 0, 0x1A460, 0x00001C57, 0x0000005E },   // m0004_dragon_upper effect
+        { 0, 0x1A474, 0x00001D65, 0x0000005E },   // m0004_dragon_upper effect
+        { 0, 0x1A488, 0x00001CB1, 0x0000005E },   // m0004_dragon_upper effect
+        { 0, 0x1A49C, 0x00001D0B, 0x0000005E },   // m0004_dragon_upper effect
+        { 0, 0x1A5C1, 0x00001BA3, 0x0000005E },   // m0004_dragon_upper effect
+        { 0, 0x1A5D5, 0x00001BFD, 0x0000005E },   // m0004_dragon_upper effect
+        { 0, 0x1A5E9, 0x00001C57, 0x0000005E },   // m0004_dragon_upper effect
+        { 0, 0x1A5FD, 0x00001D65, 0x0000005E },   // m0004_dragon_upper effect
+        { 0, 0x1A611, 0x00001CB1, 0x0000005E },   // m0004_dragon_upper effect
+        { 0, 0x1A625, 0x00001D0B, 0x0000005E },   // m0004_dragon_upper effect
+        { 0, 0x1A74A, 0x00001BA3, 0x0000005E },   // m0004_dragon_upper effect
+        { 0, 0x1A75E, 0x00001BFD, 0x0000005E },   // m0004_dragon_upper effect
+        { 0, 0x1A772, 0x00001C57, 0x0000005E },   // m0004_dragon_upper effect
+        { 0, 0x1A786, 0x00001D65, 0x0000005E },   // m0004_dragon_upper effect
+        { 0, 0x1A79A, 0x00001CB1, 0x0000005E },   // m0004_dragon_upper effect
+        { 0, 0x1A7AE, 0x00001D0B, 0x0000005E },   // m0004_dragon_upper effect
+        { 0, 0x1A8B3, 0x00001BA3, 0x0000005E },   // m0004_dragon_upper effect
+        { 0, 0x1A8C7, 0x00001BFD, 0x0000005E },   // m0004_dragon_upper effect
+        { 0, 0x1A8EF, 0x00001C57, 0x0000005E },   // m0004_dragon_upper effect
+        { 0, 0x1A903, 0x00001D65, 0x0000005E },   // m0004_dragon_upper effect
+        { 0, 0x1A917, 0x00001CB1, 0x0000005E },   // m0004_dragon_upper effect
+        { 0, 0x1A92B, 0x00001D0B, 0x0000005E },   // m0004_dragon_upper effect
+        { 0, 0x1AA1C, 0x00001BA3, 0x0000005E },   // m0004_dragon_upper effect
+        { 0, 0x1AA30, 0x00001BFD, 0x0000005E },   // m0004_dragon_upper effect
+        { 0, 0x1AA58, 0x00001C57, 0x0000005E },   // m0004_dragon_upper effect
+        { 0, 0x1AA6C, 0x00001D65, 0x0000005E },   // m0004_dragon_upper effect
+        { 0, 0x1AA80, 0x00001CB1, 0x0000005E },   // m0004_dragon_upper effect
+        { 0, 0x1AA94, 0x00001D0B, 0x0000005E },   // m0004_dragon_upper effect
+        { 0, 0x1AB75, 0x00000A9D, 0x0000005E },   // m0004_dragon_upper effect
+        { 0, 0x1AB89, 0x000009A9, 0x0000005E },   // m0004_dragon_upper effect
+        { 0, 0x1AE58, 0x00001DCB, 0x0000005E },   // m0004_dragon_upper effect
+        { 0, 0x1AE80, 0x00001E74, 0x0000005E },   // m0004_dragon_upper voice
+        { 0, 0x1B116, 0x00001DCB, 0x0000005E },   // m0004_dragon_upper effect
+        { 0, 0x1B13E, 0x00001E74, 0x0000005E },   // m0004_dragon_upper voice
+        { 0, 0x1B29F, 0x00001F26, 0x0000005E },   // m0004_dragon_upper effect
+        { 0, 0x1B2C7, 0x00001E74, 0x0000005E },   // m0004_dragon_upper voice
+        { 0, 0x1B58D, 0x00001DCB, 0x0000005E },   // m0004_dragon_upper effect
+        { 0, 0x1B5B5, 0x00001E74, 0x0000005E },   // m0004_dragon_upper voice
+        { 0, 0x1B77E, 0x00001F26, 0x0000005E },   // m0004_dragon_upper effect
+        { 0, 0x1B7A6, 0x00001E74, 0x0000005E },   // m0004_dragon_upper voice
+        { 0, 0x1BC53, 0x00000006, 0x0000005E },   // m0004_dragon_upper voice
+        { 0, 0x1BD58, 0x00000006, 0x0000005E },   // m0004_dragon_upper voice
+        { 0, 0x1C1C5, 0x000002B6, 0x0000005E },   // m0004_dragon_upper voice
+        { 0, 0x1C2A6, 0x000002B6, 0x0000005E },   // m0004_dragon_upper voice
+        { 0, 0x1C3BF, 0x00002024, 0x0000005E },   // m0004_dragon_upper effect
+        { 0, 0x1C3D3, 0x000020D8, 0x0000005E },   // m0004_dragon_upper effect switch
+        { 0, 0x1C3FB, 0x0000207E, 0x0000005E },   // m0004_dragon_upper effect
+        { 0, 0x1C514, 0x00000006, 0x0000005E },   // m0004_dragon_upper voice
+        { 0, 0x1C528, 0x00002024, 0x0000005E },   // m0004_dragon_upper effect
+        { 0, 0x1C53C, 0x000020D8, 0x0000005E },   // m0004_dragon_upper effect switch
+        { 0, 0x1C564, 0x0000207E, 0x0000005E },   // m0004_dragon_upper effect
+        { 0, 0x1C67D, 0x00000006, 0x0000005E },   // m0004_dragon_upper voice
+        { 0, 0x1C691, 0x00002024, 0x0000005E },   // m0004_dragon_upper effect
+        { 0, 0x1C6A5, 0x000020D8, 0x0000005E },   // m0004_dragon_upper effect switch
+        { 0, 0x1C6CD, 0x0000207E, 0x0000005E },   // m0004_dragon_upper effect
+        { 0, 0x1CB4E, 0x000002B6, 0x0000005E },   // m0004_dragon_upper voice
+        { 0, 0x1CC2F, 0x000002B6, 0x0000005E },   // m0004_dragon_upper voice
+        { 0, 0x1CD24, 0x000002B6, 0x0000005E },   // m0004_dragon_upper voice
+        { 0, 0x1D69F, 0x000002B6, 0x0000005E },   // m0004_dragon_upper voice
+        { 0, 0x1D780, 0x000002B6, 0x0000005E },   // m0004_dragon_upper voice
+        { 0, 0x1E2B6, 0x00000F57, 0x0000005E },   // m0004_dragon_upper effect
+        { 0, 0x1E2DE, 0x00000A9D, 0x0000005E },   // m0004_dragon_upper effect
+        { 0, 0x1E2F2, 0x000009A9, 0x0000005E },   // m0004_dragon_upper effect
+        { 0, 0x1E79B, 0x0000081E, 0x0000005E },   // m0004_dragon_upper camera shake
+        { 0, 0x1E7AF, 0x0000082D, 0x0000005E },   // m0004_dragon_upper rumble
+        { 0, 0x1E7C3, 0x0000081E, 0x0000005E },   // m0004_dragon_upper camera shake
+        { 0, 0x1E7D7, 0x0000082D, 0x0000005E },   // m0004_dragon_upper rumble
+        { 0, 0x1E7EB, 0x0000083F, 0x0000005E },   // m0004_dragon_upper blur
+        { 0, 0x1E813, 0x0000081E, 0x0000005E },   // m0004_dragon_upper camera shake
+        { 0, 0x1E827, 0x00000836, 0x0000005E },   // m0004_dragon_upper rumble
         { 1, 0x00756, 0x000000AF, 0x00000006 },   // m0004_ride_dragon_lower effect switch
         { 1, 0x0076A, 0x0000010B, 0x00000006 },   // m0004_ride_dragon_lower effect switch
         { 1, 0x00792, 0x00000167, 0x00000006 },   // m0004_ride_dragon_lower effect switch
@@ -772,120 +772,120 @@ namespace bm::broomchart
         { 2, 0x00472, 0x00000218, 0x00000037 },   // m0004_ride_dragon_upper effect switch
         { 2, 0x00486, 0x00000274, 0x00000037 },   // m0004_ride_dragon_upper effect switch
         { 2, 0x00A17, 0x0000040C, 0x00000037 },   // m0004_ride_dragon_upper effect
-        { 2, 0x0149E, 0x000004FA, 0x00000037 },   // m0004_ride_dragon_upper effect
-        { 2, 0x01593, 0x0000059B, 0x00000037 },   // m0004_ride_dragon_upper effect
-        { 2, 0x015A7, 0x00000642, 0x00000037 },   // m0004_ride_dragon_upper voice
-        { 2, 0x01862, 0x000006B7, 0x00000037 },   // m0004_ride_dragon_upper effect switch
-        { 2, 0x01993, 0x00000789, 0x00000037 },   // m0004_ride_dragon_upper effect switch
-        { 2, 0x01BFD, 0x0000082A, 0x00000037 },   // m0004_ride_dragon_upper effect switch
-        { 2, 0x01C11, 0x00000886, 0x00000037 },   // m0004_ride_dragon_upper effect switch
-        { 2, 0x01C25, 0x000008E2, 0x00000037 },   // m0004_ride_dragon_upper effect switch
-        { 2, 0x01C39, 0x0000093E, 0x00000037 },   // m0004_ride_dragon_upper effect switch
-        { 2, 0x01C4D, 0x0000099A, 0x00000037 },   // m0004_ride_dragon_upper effect switch
-        { 2, 0x01C61, 0x0000099A, 0x00000037 },   // m0004_ride_dragon_upper effect switch
-        { 2, 0x01C75, 0x000009F6, 0x00000037 },   // m0004_ride_dragon_upper effect switch
-        { 2, 0x01C89, 0x00000A52, 0x00000037 },   // m0004_ride_dragon_upper effect switch
-        { 2, 0x01CB1, 0x00000AAE, 0x00000037 },   // m0004_ride_dragon_upper effect switch
-        { 2, 0x01CC5, 0x00000AAE, 0x00000037 },   // m0004_ride_dragon_upper effect switch
-        { 2, 0x01CD9, 0x00000B0A, 0x00000037 },   // m0004_ride_dragon_upper effect switch
-        { 2, 0x01CED, 0x00000B66, 0x00000037 },   // m0004_ride_dragon_upper effect switch
-        { 2, 0x01F7B, 0x0000082A, 0x00000037 },   // m0004_ride_dragon_upper effect switch
-        { 2, 0x01F8F, 0x00000886, 0x00000037 },   // m0004_ride_dragon_upper effect switch
-        { 2, 0x01FA3, 0x000008E2, 0x00000037 },   // m0004_ride_dragon_upper effect switch
-        { 2, 0x01FB7, 0x0000093E, 0x00000037 },   // m0004_ride_dragon_upper effect switch
-        { 2, 0x01FCB, 0x0000099A, 0x00000037 },   // m0004_ride_dragon_upper effect switch
-        { 2, 0x01FDF, 0x0000099A, 0x00000037 },   // m0004_ride_dragon_upper effect switch
-        { 2, 0x01FF3, 0x000009F6, 0x00000037 },   // m0004_ride_dragon_upper effect switch
-        { 2, 0x02007, 0x00000A52, 0x00000037 },   // m0004_ride_dragon_upper effect switch
-        { 2, 0x0202F, 0x00000AAE, 0x00000037 },   // m0004_ride_dragon_upper effect switch
-        { 2, 0x02043, 0x00000AAE, 0x00000037 },   // m0004_ride_dragon_upper effect switch
-        { 2, 0x02057, 0x00000B0A, 0x00000037 },   // m0004_ride_dragon_upper effect switch
-        { 2, 0x0206B, 0x00000B66, 0x00000037 },   // m0004_ride_dragon_upper effect switch
-        { 2, 0x022F9, 0x0000082A, 0x00000037 },   // m0004_ride_dragon_upper effect switch
-        { 2, 0x0230D, 0x00000886, 0x00000037 },   // m0004_ride_dragon_upper effect switch
-        { 2, 0x02321, 0x000008E2, 0x00000037 },   // m0004_ride_dragon_upper effect switch
-        { 2, 0x02335, 0x0000093E, 0x00000037 },   // m0004_ride_dragon_upper effect switch
-        { 2, 0x02349, 0x0000099A, 0x00000037 },   // m0004_ride_dragon_upper effect switch
-        { 2, 0x0235D, 0x0000099A, 0x00000037 },   // m0004_ride_dragon_upper effect switch
-        { 2, 0x02371, 0x000009F6, 0x00000037 },   // m0004_ride_dragon_upper effect switch
-        { 2, 0x02385, 0x00000A52, 0x00000037 },   // m0004_ride_dragon_upper effect switch
-        { 2, 0x023D5, 0x00000AAE, 0x00000037 },   // m0004_ride_dragon_upper effect switch
-        { 2, 0x023E9, 0x00000AAE, 0x00000037 },   // m0004_ride_dragon_upper effect switch
-        { 2, 0x023FD, 0x00000B0A, 0x00000037 },   // m0004_ride_dragon_upper effect switch
-        { 2, 0x02411, 0x00000B66, 0x00000037 },   // m0004_ride_dragon_upper effect switch
-        { 2, 0x02EAB, 0x00000D07, 0x00000037 },   // m0004_ride_dragon_upper effect
-        { 2, 0x02FB4, 0x0000059B, 0x00000037 },   // m0004_ride_dragon_upper effect
-        { 2, 0x02FC8, 0x00000642, 0x00000037 },   // m0004_ride_dragon_upper voice
-        { 2, 0x030E5, 0x00000D07, 0x00000037 },   // m0004_ride_dragon_upper effect
-        { 2, 0x031EE, 0x0000059B, 0x00000037 },   // m0004_ride_dragon_upper effect
-        { 2, 0x03202, 0x00000642, 0x00000037 },   // m0004_ride_dragon_upper voice
-        { 2, 0x0331F, 0x00000DAE, 0x00000037 },   // m0004_ride_dragon_upper effect
-        { 2, 0x0343C, 0x00000E08, 0x00000037 },   // m0004_ride_dragon_upper effect
-        { 2, 0x03559, 0x00000E62, 0x00000037 },   // m0004_ride_dragon_upper effect
-        { 2, 0x0366E, 0x00000EBC, 0x00000037 },   // m0004_ride_dragon_upper rumble
-        { 2, 0x03682, 0x00000ECE, 0x00000037 },   // m0004_ride_dragon_upper camera shake switch
-        { 2, 0x03696, 0x00000F41, 0x00000037 },   // m0004_ride_dragon_upper effect
-        { 2, 0x036AA, 0x00000EBC, 0x00000037 },   // m0004_ride_dragon_upper rumble
-        { 2, 0x036BE, 0x00000F41, 0x00000037 },   // m0004_ride_dragon_upper effect
-        { 2, 0x036D2, 0x00000EC5, 0x00000037 },   // m0004_ride_dragon_upper rumble
-        { 2, 0x036FA, 0x00000EE1, 0x00000037 },   // m0004_ride_dragon_upper camera shake switch
-        { 2, 0x03722, 0x00000DAE, 0x00000037 },   // m0004_ride_dragon_upper effect
-        { 2, 0x03837, 0x00000EBC, 0x00000037 },   // m0004_ride_dragon_upper rumble
-        { 2, 0x0384B, 0x00000ECE, 0x00000037 },   // m0004_ride_dragon_upper camera shake switch
-        { 2, 0x0385F, 0x00000F41, 0x00000037 },   // m0004_ride_dragon_upper effect
-        { 2, 0x03873, 0x00000EBC, 0x00000037 },   // m0004_ride_dragon_upper rumble
-        { 2, 0x03887, 0x00000F41, 0x00000037 },   // m0004_ride_dragon_upper effect
-        { 2, 0x0389B, 0x00000EC5, 0x00000037 },   // m0004_ride_dragon_upper rumble
-        { 2, 0x038C3, 0x00000EE1, 0x00000037 },   // m0004_ride_dragon_upper camera shake switch
-        { 2, 0x038EB, 0x00000DAE, 0x00000037 },   // m0004_ride_dragon_upper effect
-        { 2, 0x039EC, 0x00000EBC, 0x00000037 },   // m0004_ride_dragon_upper rumble
-        { 2, 0x03A00, 0x00000ECE, 0x00000037 },   // m0004_ride_dragon_upper camera shake switch
-        { 2, 0x03A14, 0x00000F41, 0x00000037 },   // m0004_ride_dragon_upper effect
-        { 2, 0x03A28, 0x00000EBC, 0x00000037 },   // m0004_ride_dragon_upper rumble
-        { 2, 0x03A3C, 0x00000F41, 0x00000037 },   // m0004_ride_dragon_upper effect
-        { 2, 0x03A50, 0x00000EC5, 0x00000037 },   // m0004_ride_dragon_upper rumble
-        { 2, 0x03A78, 0x00000EE1, 0x00000037 },   // m0004_ride_dragon_upper camera shake switch
-        { 2, 0x03AA0, 0x00000E08, 0x00000037 },   // m0004_ride_dragon_upper effect
-        { 2, 0x03BA1, 0x00000EBC, 0x00000037 },   // m0004_ride_dragon_upper rumble
-        { 2, 0x03BB5, 0x00000ECE, 0x00000037 },   // m0004_ride_dragon_upper camera shake switch
-        { 2, 0x03BC9, 0x00000F41, 0x00000037 },   // m0004_ride_dragon_upper effect
-        { 2, 0x03BDD, 0x00000EBC, 0x00000037 },   // m0004_ride_dragon_upper rumble
-        { 2, 0x03BF1, 0x00000F41, 0x00000037 },   // m0004_ride_dragon_upper effect
-        { 2, 0x03C05, 0x00000EC5, 0x00000037 },   // m0004_ride_dragon_upper rumble
-        { 2, 0x03C2D, 0x00000EE1, 0x00000037 },   // m0004_ride_dragon_upper camera shake switch
-        { 2, 0x03C55, 0x00000E62, 0x00000037 },   // m0004_ride_dragon_upper effect
-        { 2, 0x03D4A, 0x000006B7, 0x00000037 },   // m0004_ride_dragon_upper effect switch
-        { 2, 0x03E8F, 0x00000789, 0x00000037 },   // m0004_ride_dragon_upper effect switch
-        { 2, 0x04105, 0x00000FD6, 0x00000037 },   // m0004_ride_dragon_upper effect switch
-        { 2, 0x045E1, 0x0000112F, 0x00000037 },   // m0004_ride_dragon_upper camera shake
-        { 2, 0x045F5, 0x0000113E, 0x00000037 },   // m0004_ride_dragon_upper blur
-        { 2, 0x04609, 0x00001150, 0x00000037 },   // m0004_ride_dragon_upper blur
-        { 2, 0x04631, 0x00001171, 0x00000037 },   // m0004_ride_dragon_upper rumble
-        { 2, 0x04645, 0x00001198, 0x00000037 },   // m0004_ride_dragon_upper effect switch
-        { 2, 0x0473A, 0x0000112F, 0x00000037 },   // m0004_ride_dragon_upper camera shake
-        { 2, 0x0474E, 0x0000113E, 0x00000037 },   // m0004_ride_dragon_upper blur
-        { 2, 0x04762, 0x00001150, 0x00000037 },   // m0004_ride_dragon_upper blur
-        { 2, 0x0478A, 0x00001198, 0x00000037 },   // m0004_ride_dragon_upper effect switch
-        { 2, 0x0479E, 0x000012E0, 0x00000037 },   // m0004_ride_dragon_upper effect
-        { 2, 0x047EE, 0x00001171, 0x00000037 },   // m0004_ride_dragon_upper rumble
-        { 2, 0x04802, 0x00001171, 0x00000037 },   // m0004_ride_dragon_upper rumble
-        { 2, 0x04816, 0x00001171, 0x00000037 },   // m0004_ride_dragon_upper rumble
-        { 2, 0x0482A, 0x00001171, 0x00000037 },   // m0004_ride_dragon_upper rumble
-        { 2, 0x0483E, 0x00001171, 0x00000037 },   // m0004_ride_dragon_upper rumble
-        { 2, 0x04923, 0x000013FA, 0x00000037 },   // m0004_ride_dragon_upper effect switch
-        { 2, 0x0495F, 0x00001340, 0x00000037 },   // m0004_ride_dragon_upper camera shake
-        { 2, 0x04973, 0x0000134F, 0x00000037 },   // m0004_ride_dragon_upper blur
-        { 2, 0x04987, 0x00001361, 0x00000037 },   // m0004_ride_dragon_upper blur
-        { 2, 0x0499B, 0x00001373, 0x00000037 },   // m0004_ride_dragon_upper rumble
-        { 2, 0x04A13, 0x00001456, 0x00000037 },   // m0004_ride_dragon_upper effect
-        { 2, 0x04A27, 0x00001456, 0x00000037 },   // m0004_ride_dragon_upper effect
-        { 2, 0x04A3B, 0x000014B0, 0x00000037 },   // m0004_ride_dragon_upper effect
-        { 2, 0x04A4F, 0x0000150A, 0x00000037 },   // m0004_ride_dragon_upper effect
-        { 2, 0x04A63, 0x00001564, 0x00000037 },   // m0004_ride_dragon_upper effect
-        { 2, 0x04A77, 0x000015BE, 0x00000037 },   // m0004_ride_dragon_upper effect
-        { 2, 0x04A8B, 0x00001618, 0x00000037 },   // m0004_ride_dragon_upper effect
-        { 2, 0x04A9F, 0x00001672, 0x00000037 },   // m0004_ride_dragon_upper effect
-        { 2, 0x04AC7, 0x000016CC, 0x00000037 },   // m0004_ride_dragon_upper effect
-        { 2, 0x04ADB, 0x00001726, 0x00000037 },   // m0004_ride_dragon_upper effect
+        { 2, 0x0149E, 0x000004FC, 0x00000037 },   // m0004_ride_dragon_upper effect
+        { 2, 0x01593, 0x0000059D, 0x00000037 },   // m0004_ride_dragon_upper effect
+        { 2, 0x015A7, 0x00000646, 0x00000037 },   // m0004_ride_dragon_upper voice
+        { 2, 0x01862, 0x000006BD, 0x00000037 },   // m0004_ride_dragon_upper effect switch
+        { 2, 0x01993, 0x0000078F, 0x00000037 },   // m0004_ride_dragon_upper effect switch
+        { 2, 0x01BFD, 0x00000830, 0x00000037 },   // m0004_ride_dragon_upper effect switch
+        { 2, 0x01C11, 0x0000088C, 0x00000037 },   // m0004_ride_dragon_upper effect switch
+        { 2, 0x01C25, 0x000008E8, 0x00000037 },   // m0004_ride_dragon_upper effect switch
+        { 2, 0x01C39, 0x00000944, 0x00000037 },   // m0004_ride_dragon_upper effect switch
+        { 2, 0x01C4D, 0x000009A0, 0x00000037 },   // m0004_ride_dragon_upper effect switch
+        { 2, 0x01C61, 0x000009A0, 0x00000037 },   // m0004_ride_dragon_upper effect switch
+        { 2, 0x01C75, 0x000009FC, 0x00000037 },   // m0004_ride_dragon_upper effect switch
+        { 2, 0x01C89, 0x00000A58, 0x00000037 },   // m0004_ride_dragon_upper effect switch
+        { 2, 0x01CB1, 0x00000AB4, 0x00000037 },   // m0004_ride_dragon_upper effect switch
+        { 2, 0x01CC5, 0x00000AB4, 0x00000037 },   // m0004_ride_dragon_upper effect switch
+        { 2, 0x01CD9, 0x00000B10, 0x00000037 },   // m0004_ride_dragon_upper effect switch
+        { 2, 0x01CED, 0x00000B6C, 0x00000037 },   // m0004_ride_dragon_upper effect switch
+        { 2, 0x01F7B, 0x00000830, 0x00000037 },   // m0004_ride_dragon_upper effect switch
+        { 2, 0x01F8F, 0x0000088C, 0x00000037 },   // m0004_ride_dragon_upper effect switch
+        { 2, 0x01FA3, 0x000008E8, 0x00000037 },   // m0004_ride_dragon_upper effect switch
+        { 2, 0x01FB7, 0x00000944, 0x00000037 },   // m0004_ride_dragon_upper effect switch
+        { 2, 0x01FCB, 0x000009A0, 0x00000037 },   // m0004_ride_dragon_upper effect switch
+        { 2, 0x01FDF, 0x000009A0, 0x00000037 },   // m0004_ride_dragon_upper effect switch
+        { 2, 0x01FF3, 0x000009FC, 0x00000037 },   // m0004_ride_dragon_upper effect switch
+        { 2, 0x02007, 0x00000A58, 0x00000037 },   // m0004_ride_dragon_upper effect switch
+        { 2, 0x0202F, 0x00000AB4, 0x00000037 },   // m0004_ride_dragon_upper effect switch
+        { 2, 0x02043, 0x00000AB4, 0x00000037 },   // m0004_ride_dragon_upper effect switch
+        { 2, 0x02057, 0x00000B10, 0x00000037 },   // m0004_ride_dragon_upper effect switch
+        { 2, 0x0206B, 0x00000B6C, 0x00000037 },   // m0004_ride_dragon_upper effect switch
+        { 2, 0x022F9, 0x00000830, 0x00000037 },   // m0004_ride_dragon_upper effect switch
+        { 2, 0x0230D, 0x0000088C, 0x00000037 },   // m0004_ride_dragon_upper effect switch
+        { 2, 0x02321, 0x000008E8, 0x00000037 },   // m0004_ride_dragon_upper effect switch
+        { 2, 0x02335, 0x00000944, 0x00000037 },   // m0004_ride_dragon_upper effect switch
+        { 2, 0x02349, 0x000009A0, 0x00000037 },   // m0004_ride_dragon_upper effect switch
+        { 2, 0x0235D, 0x000009A0, 0x00000037 },   // m0004_ride_dragon_upper effect switch
+        { 2, 0x02371, 0x000009FC, 0x00000037 },   // m0004_ride_dragon_upper effect switch
+        { 2, 0x02385, 0x00000A58, 0x00000037 },   // m0004_ride_dragon_upper effect switch
+        { 2, 0x023D5, 0x00000AB4, 0x00000037 },   // m0004_ride_dragon_upper effect switch
+        { 2, 0x023E9, 0x00000AB4, 0x00000037 },   // m0004_ride_dragon_upper effect switch
+        { 2, 0x023FD, 0x00000B10, 0x00000037 },   // m0004_ride_dragon_upper effect switch
+        { 2, 0x02411, 0x00000B6C, 0x00000037 },   // m0004_ride_dragon_upper effect switch
+        { 2, 0x02EAB, 0x00000D0F, 0x00000037 },   // m0004_ride_dragon_upper effect
+        { 2, 0x02FB4, 0x0000059D, 0x00000037 },   // m0004_ride_dragon_upper effect
+        { 2, 0x02FC8, 0x00000646, 0x00000037 },   // m0004_ride_dragon_upper voice
+        { 2, 0x030E5, 0x00000D0F, 0x00000037 },   // m0004_ride_dragon_upper effect
+        { 2, 0x031EE, 0x0000059D, 0x00000037 },   // m0004_ride_dragon_upper effect
+        { 2, 0x03202, 0x00000646, 0x00000037 },   // m0004_ride_dragon_upper voice
+        { 2, 0x0331F, 0x00000DB8, 0x00000037 },   // m0004_ride_dragon_upper effect
+        { 2, 0x0343C, 0x00000E12, 0x00000037 },   // m0004_ride_dragon_upper effect
+        { 2, 0x03559, 0x00000E6C, 0x00000037 },   // m0004_ride_dragon_upper effect
+        { 2, 0x0366E, 0x00000EC6, 0x00000037 },   // m0004_ride_dragon_upper rumble
+        { 2, 0x03682, 0x00000ED8, 0x00000037 },   // m0004_ride_dragon_upper camera shake switch
+        { 2, 0x03696, 0x00000F4D, 0x00000037 },   // m0004_ride_dragon_upper effect
+        { 2, 0x036AA, 0x00000EC6, 0x00000037 },   // m0004_ride_dragon_upper rumble
+        { 2, 0x036BE, 0x00000F4D, 0x00000037 },   // m0004_ride_dragon_upper effect
+        { 2, 0x036D2, 0x00000ECF, 0x00000037 },   // m0004_ride_dragon_upper rumble
+        { 2, 0x036FA, 0x00000EEB, 0x00000037 },   // m0004_ride_dragon_upper camera shake switch
+        { 2, 0x03722, 0x00000DB8, 0x00000037 },   // m0004_ride_dragon_upper effect
+        { 2, 0x03837, 0x00000EC6, 0x00000037 },   // m0004_ride_dragon_upper rumble
+        { 2, 0x0384B, 0x00000ED8, 0x00000037 },   // m0004_ride_dragon_upper camera shake switch
+        { 2, 0x0385F, 0x00000F4D, 0x00000037 },   // m0004_ride_dragon_upper effect
+        { 2, 0x03873, 0x00000EC6, 0x00000037 },   // m0004_ride_dragon_upper rumble
+        { 2, 0x03887, 0x00000F4D, 0x00000037 },   // m0004_ride_dragon_upper effect
+        { 2, 0x0389B, 0x00000ECF, 0x00000037 },   // m0004_ride_dragon_upper rumble
+        { 2, 0x038C3, 0x00000EEB, 0x00000037 },   // m0004_ride_dragon_upper camera shake switch
+        { 2, 0x038EB, 0x00000DB8, 0x00000037 },   // m0004_ride_dragon_upper effect
+        { 2, 0x039EC, 0x00000EC6, 0x00000037 },   // m0004_ride_dragon_upper rumble
+        { 2, 0x03A00, 0x00000ED8, 0x00000037 },   // m0004_ride_dragon_upper camera shake switch
+        { 2, 0x03A14, 0x00000F4D, 0x00000037 },   // m0004_ride_dragon_upper effect
+        { 2, 0x03A28, 0x00000EC6, 0x00000037 },   // m0004_ride_dragon_upper rumble
+        { 2, 0x03A3C, 0x00000F4D, 0x00000037 },   // m0004_ride_dragon_upper effect
+        { 2, 0x03A50, 0x00000ECF, 0x00000037 },   // m0004_ride_dragon_upper rumble
+        { 2, 0x03A78, 0x00000EEB, 0x00000037 },   // m0004_ride_dragon_upper camera shake switch
+        { 2, 0x03AA0, 0x00000E12, 0x00000037 },   // m0004_ride_dragon_upper effect
+        { 2, 0x03BA1, 0x00000EC6, 0x00000037 },   // m0004_ride_dragon_upper rumble
+        { 2, 0x03BB5, 0x00000ED8, 0x00000037 },   // m0004_ride_dragon_upper camera shake switch
+        { 2, 0x03BC9, 0x00000F4D, 0x00000037 },   // m0004_ride_dragon_upper effect
+        { 2, 0x03BDD, 0x00000EC6, 0x00000037 },   // m0004_ride_dragon_upper rumble
+        { 2, 0x03BF1, 0x00000F4D, 0x00000037 },   // m0004_ride_dragon_upper effect
+        { 2, 0x03C05, 0x00000ECF, 0x00000037 },   // m0004_ride_dragon_upper rumble
+        { 2, 0x03C2D, 0x00000EEB, 0x00000037 },   // m0004_ride_dragon_upper camera shake switch
+        { 2, 0x03C55, 0x00000E6C, 0x00000037 },   // m0004_ride_dragon_upper effect
+        { 2, 0x03D4A, 0x000006BD, 0x00000037 },   // m0004_ride_dragon_upper effect switch
+        { 2, 0x03E8F, 0x0000078F, 0x00000037 },   // m0004_ride_dragon_upper effect switch
+        { 2, 0x04105, 0x00000FE2, 0x00000037 },   // m0004_ride_dragon_upper effect switch
+        { 2, 0x045E1, 0x0000113D, 0x00000037 },   // m0004_ride_dragon_upper camera shake
+        { 2, 0x045F5, 0x0000114C, 0x00000037 },   // m0004_ride_dragon_upper blur
+        { 2, 0x04609, 0x0000115E, 0x00000037 },   // m0004_ride_dragon_upper blur
+        { 2, 0x04631, 0x0000117F, 0x00000037 },   // m0004_ride_dragon_upper rumble
+        { 2, 0x04645, 0x000011A6, 0x00000037 },   // m0004_ride_dragon_upper effect switch
+        { 2, 0x0473A, 0x0000113D, 0x00000037 },   // m0004_ride_dragon_upper camera shake
+        { 2, 0x0474E, 0x0000114C, 0x00000037 },   // m0004_ride_dragon_upper blur
+        { 2, 0x04762, 0x0000115E, 0x00000037 },   // m0004_ride_dragon_upper blur
+        { 2, 0x0478A, 0x000011A6, 0x00000037 },   // m0004_ride_dragon_upper effect switch
+        { 2, 0x0479E, 0x000012EE, 0x00000037 },   // m0004_ride_dragon_upper effect
+        { 2, 0x047EE, 0x0000117F, 0x00000037 },   // m0004_ride_dragon_upper rumble
+        { 2, 0x04802, 0x0000117F, 0x00000037 },   // m0004_ride_dragon_upper rumble
+        { 2, 0x04816, 0x0000117F, 0x00000037 },   // m0004_ride_dragon_upper rumble
+        { 2, 0x0482A, 0x0000117F, 0x00000037 },   // m0004_ride_dragon_upper rumble
+        { 2, 0x0483E, 0x0000117F, 0x00000037 },   // m0004_ride_dragon_upper rumble
+        { 2, 0x04923, 0x0000140A, 0x00000037 },   // m0004_ride_dragon_upper effect switch
+        { 2, 0x0495F, 0x0000134E, 0x00000037 },   // m0004_ride_dragon_upper camera shake
+        { 2, 0x04973, 0x0000135D, 0x00000037 },   // m0004_ride_dragon_upper blur
+        { 2, 0x04987, 0x0000136F, 0x00000037 },   // m0004_ride_dragon_upper blur
+        { 2, 0x0499B, 0x00001381, 0x00000037 },   // m0004_ride_dragon_upper rumble
+        { 2, 0x04A13, 0x00001466, 0x00000037 },   // m0004_ride_dragon_upper effect
+        { 2, 0x04A27, 0x00001466, 0x00000037 },   // m0004_ride_dragon_upper effect
+        { 2, 0x04A3B, 0x000014C0, 0x00000037 },   // m0004_ride_dragon_upper effect
+        { 2, 0x04A4F, 0x0000151A, 0x00000037 },   // m0004_ride_dragon_upper effect
+        { 2, 0x04A63, 0x00001574, 0x00000037 },   // m0004_ride_dragon_upper effect
+        { 2, 0x04A77, 0x000015CE, 0x00000037 },   // m0004_ride_dragon_upper effect
+        { 2, 0x04A8B, 0x00001628, 0x00000037 },   // m0004_ride_dragon_upper effect
+        { 2, 0x04A9F, 0x00001682, 0x00000037 },   // m0004_ride_dragon_upper effect
+        { 2, 0x04AC7, 0x000016DC, 0x00000037 },   // m0004_ride_dragon_upper effect
+        { 2, 0x04ADB, 0x00001736, 0x00000037 },   // m0004_ride_dragon_upper effect
     };
 }
