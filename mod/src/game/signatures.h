@@ -214,21 +214,31 @@ namespace bm::sig
     // The three request messages on 3999. Each class's vtable is three
     // qwords, (a, b, function), and the function is unique by its body: the
     // wedge choice and the mount call are deserialisers (+0x2E5DF40 and
-    // +0x2E84950), the loading complete message a jump thunk (+0x2E0BB40).
+    // +0x2E84B80), the loading complete message a jump thunk (+0x2E0BB40).
     // The registration stub loads the vtable start, which is two slots before
-    // the function. Ids on 3999 were 0x0AC0, 0x0871 and 0x0BA8.
-    inline constexpr const char* kSig_ReqFn_LoadingComplete =
-        "E9 ?? ?? ?? ?? 22 04 C4 2E 0F 88 86 22 A4 02 57 E9 ?? ?? ?? ?? 65 30 E9 E7 19 B9 00 9C B7 CB";
+    // the function. On 3999 the first two ids were 0x0AC0 and 0x0871.
+    // The bytes around that thunk are filler the protector writes anew for each
+    // build, so 4014 lost the pattern that ran through them. The function the
+    // thunk jumps to has constants that change the same way, but a stretch
+    // 0x110 to 0x126 bytes into it is the game's own code, found once on 3732,
+    // 3840, 3850, 3999 and 4014. On each of them one registered message jumps
+    // to within 0x200 bytes before it, and on the three that have names its
+    // name is TrocTrLoadingCompleteReq.
+    inline constexpr const char* kSig_ReqBody_LoadingComplete =
+        "49 8B 4F 68 44 0F B6 45 77 48 8D 55 7F 48 8B 89 A0 01 00 00 E8 ?? ?? ?? ?? 8B 5D 7F 85 DB";
+    inline constexpr unsigned kReqBody_MaxIn = 0x200;
     inline constexpr const char* kSig_ReqFn_WedgeChoice =
         "48 89 5C 24 08 55 56 57 41 54 41 55 41 56 41 57 48 8D AC 24 30 FE FF FF 48 81 EC E0 02 00 00 4D 8B F0 48 8B "
         "DA 48 8B F1 4D 8B 78 18 41 0F B7 4F 03";
+    // The mount call's pattern was the function of TrocTrFireMercenaryReq, the
+    // message next to it, until the 4014 port, so id 0x0BA8 on 3999 was that
+    // one. The right function is the same 266 instructions on 3732, 3840,
+    // 3850, 3999 (+0x2E84B80) and 4014 (+0x2E84C50), and the pattern is found
+    // once on each.
     inline constexpr const char* kSig_ReqFn_MountCall =
-        "48 89 5C 24 08 55 56 57 41 54 41 55 41 56 41 57 48 8D 6C 24 D9 48 81 EC E0 00 00 00 4D 8B F0 48 8B FA 48 8B "
-        "F1 4D 8B 78 18 41 0F B7 4F 03 41 0F B7 40 10 48 83 E8 05 48 3B C1 0F 85 ?? ?? ?? ?? 41 80 78 38 00 75 0E B8 "
-        "C1 7F 00 00 66 3B C1 0F 82 ?? ?? ?? ?? 33 DB 38 5E 21 74 07 89 1A E9 ?? ?? ?? ?? 4C 8D 25 ?? ?? ?? ?? 4C 89 "
-        "65 EF C6 45 F7 00 48 89 5D FF 48 89 5D 07 4C 8D 2D ?? ?? ?? ?? 4C 89 6D EF 49 8D 47 05 48 89 45 0F 89 4D 17 "
-        "89 5D 1B 48 8B 45 EF 4C 8B 48 28 48 8D 05 ?? ?? ?? ?? 41 B8 08 00 00 00 48 8D 55 77 48 8D 4D EF 4C 3B C8 75 "
-        "07 E8 ?? ?? ?? ?? EB 03 41 FF D1 84 C0 74 79 48 8B 45 77 48 89 45 77";
+        "48 89 5C 24 08 55 56 57 41 54 41 55 41 56 41 57 48 8D 6C 24 B0 48 81 EC 60 01 00 00 49 8B D8 48 8B FA 4C 8B "
+        "F9 4D 8B 70 18 41 0F B7 4E 03 41 0F B7 40 10 48 83 E8 05 48 3B C1 0F 85 ?? ?? ?? ?? 41 80 78 38 00 75 0E B8 "
+        "C1 7F 00 00 66 3B C1 0F 82 ?? ?? ?? ?? 41 80 7F 21 00 74 09";
     inline constexpr unsigned kReqFn_VtableBack = 0x10;
 
     // ---- The call --------------------------------------------------------
