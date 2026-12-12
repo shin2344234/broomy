@@ -9,7 +9,8 @@ the broom and for Kliff, and a `Broom_Ride` interaction, all unused. The
 plugin wires them up as Broomy, a mount of its own in the saddle wedge of the
 Character radial. The Wyvern and every other mount stay as they are.
 
-Target: Crimson Desert exe 1.0.0.3999 (game 2.07.00). On exe 1.0.0.3840 use Broomy 1.0.16, and on exe 1.0.0.3732 use Broomy 1.0.14.
+Target: Crimson Desert exe 1.0.0.4014 (game 2.07.01) and exe 1.0.0.3999 (game
+2.07.00). 1.0.18 is not tested in play on 4014. On exe 1.0.0.3850 or 1.0.0.3840 use Broomy 1.0.16, and on exe 1.0.0.3732 use Broomy 1.0.14.
 Players should read `mod/README.md`, which ships with the plugin and covers
 installing, settings and the known limits.
 

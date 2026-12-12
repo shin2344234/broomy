@@ -1,12 +1,18 @@
-# Broomy 1.0.17
+# Broomy 1.0.18
 
-For Crimson Desert exe 1.0.0.3999 (game 2.07.00).
-On exe 1.0.0.3840 use Broomy 1.0.16, on exe 1.0.0.3732 use Broomy 1.0.14, on exe 1.0.0.3663 use Broomy 1.0.13, and on an older game Broomy 1.0.11.
+For Crimson Desert exe 1.0.0.4014 (game 2.07.01) and exe 1.0.0.3999 (game
+2.07.00). On exe 1.0.0.3850 or 1.0.0.3840 use Broomy 1.0.16, on exe 1.0.0.3732 use Broomy 1.0.14, on exe 1.0.0.3663 use Broomy 1.0.13, and on an older game Broomy 1.0.11.
+
+1.0.18 is the port to 4014. 1.0.17 can't find the game's loading message there,
+so it never gives your save the broom. 1.0.18 finds it by the game's own code.
+It also looks for the right mount call message. 1.0.17 matched a different one
+and missed calls for a mount that was already out. 1.0.18 is checked against the
+4014 exe and not tested in play. If you play it on 4014, please say how it went, working or not.
 
 1.0.17 is the port to 3999. That update took the class names out of the exe,
 so the plugin finds the loader, the chart, the roster and the requests another
 way. It also reads the new characterinfo and interactioninfo layouts, the new
-map icon and the charts' new node size. It runs on 3999 only. I rode Broomy on
+map icon and the charts' new node size. It doesn't run on 2.06.x. I rode Broomy on
 3999 before this went out.
 
 1.0.16 fixes the side saddle. Each foot used to be turned to one fixed angle
