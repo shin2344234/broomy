@@ -84,7 +84,7 @@ namespace bm::equipfix
     {
         const uintptr_t fn = mem::FindUnique(kSig_EquipCopy);
         char why[96] = "not found";
-        if (!fn || !farhook::Install("equipment copy", fn, reinterpret_cast<void*>(&Detour),
+        if (!fn || !farhook::Chain("equipment copy", fn, reinterpret_cast<void*>(&Detour),
                                      reinterpret_cast<void**>(&g_original), why, sizeof why))
         {
             LOG_ERR("[equip] the equipment copy is not guarded (%s), so a summon of Broomy can crash.", why);
@@ -92,7 +92,7 @@ namespace bm::equipfix
         }
         const uintptr_t to = mem::FindUnique(kSig_EquipCopyTo);
         char why2[96] = "not found";
-        if (!to || !farhook::Install("equipment copy to array", to, reinterpret_cast<void*>(&CopyToDetour),
+        if (!to || !farhook::Chain("equipment copy to array", to, reinterpret_cast<void*>(&CopyToDetour),
                                      reinterpret_cast<void**>(&g_copyToOriginal), why2, sizeof why2))
         {
             LOG_ERR("[equip] the second equipment copy is not guarded (%s), so a summon of Broomy can crash.", why2);

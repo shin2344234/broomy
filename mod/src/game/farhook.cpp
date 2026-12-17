@@ -1,4 +1,5 @@
 #include "game/farhook.h"
+#include "game/mem.h"
 
 #include <Windows.h>
 #include <TlHelp32.h>
@@ -306,6 +307,15 @@ namespace bm::farhook
         if (!WriteCode(target + off, &detour, 8, why, whyLen)) { *original = nullptr; return false; }
         ++g_n;
         return true;
+    }
+
+    bool Chain(const char* name, uintptr_t target, void* detour, void** original, char* why, unsigned whyLen)
+    {
+        if (AbsJumpTarget(target)) return InstallOverAbsJump(name, target, detour, original, why, whyLen);
+        uint8_t op = 0;
+        if (target && bm::mem::Read8(target, &op) && op == 0xE9)
+            return InstallOverJump(name, target, detour, original, why, whyLen);
+        return Install(name, target, detour, original, why, whyLen);
     }
 
     bool InstallBranch(const char* name, uintptr_t at, const unsigned char* expect, unsigned len,

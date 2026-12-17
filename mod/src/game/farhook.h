@@ -37,6 +37,13 @@ namespace bm::farhook
     // What InstallOverAbsJump would take over: the address such a patch jumps
     // to, or 0 when the entry is not one.
     uintptr_t AbsJumpTarget(uintptr_t target);
+
+    // Install, InstallOverAbsJump or InstallOverJump, whichever the entry
+    // needs. An entry another mod has already patched with an absolute jump
+    // or a five-byte `jmp rel32` is chained over, so the detour runs first,
+    // then the other mod's, then the game's. An untouched entry gets the same
+    // patch as Install.
+    bool Chain(const char* name, uintptr_t target, void* detour, void** original, char* why, unsigned whyLen);
     // Replaces `len` bytes at `at`, which must read `expect`, with a jump to
     // `code` (copied to Broomy's code page through a relay in int3 padding)
     // and nops. `code` holds the replaced instructions' work and jumps back

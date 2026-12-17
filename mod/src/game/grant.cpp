@@ -1190,17 +1190,22 @@ namespace bm::grant
         }
         if (!ReadRequestIds()) return false;
         char why[96] = {}, why2[96] = {}, why3[96] = {}, why4[96] = {};
-        const bool a = farhook::Install("request sender", send, reinterpret_cast<void*>(&SendDetour),
+        const bool a = farhook::Chain("request sender", send, reinterpret_cast<void*>(&SendDetour),
                                         reinterpret_cast<void**>(&g_sendOriginal), why, sizeof why);
-        const bool b = a && farhook::Install("server hire", hire, reinterpret_cast<void*>(&HireDetour),
-                                             reinterpret_cast<void**>(&g_hireOriginal), why2, sizeof why2);
-        const bool c = b && farhook::Install("actor lookup", lookup, reinterpret_cast<void*>(&LookupDetour),
-                                             reinterpret_cast<void**>(&g_lookupOriginal), why3, sizeof why3);
-        const bool d = c && farhook::Install("server movement handler", move, reinterpret_cast<void*>(&MoveDetour),
-                                             reinterpret_cast<void**>(&g_moveOriginal), why4, sizeof why4);
+        const bool b = a && farhook::Chain("server hire", hire, reinterpret_cast<void*>(&HireDetour),
+                                           reinterpret_cast<void**>(&g_hireOriginal), why2, sizeof why2);
+        const bool c = b && farhook::Chain("actor lookup", lookup, reinterpret_cast<void*>(&LookupDetour),
+                                           reinterpret_cast<void**>(&g_lookupOriginal), why3, sizeof why3);
+        const bool d = c && farhook::Chain("server movement handler", move, reinterpret_cast<void*>(&MoveDetour),
+                                           reinterpret_cast<void**>(&g_moveOriginal), why4, sizeof why4);
         if (!d)
         {
-            LOG_ERR("[grant] could not hook (%s%s%s%s), so Broomy is not given this session.", why, why2, why3, why4);
+            // The hooks go in one after another and stop at the first failure,
+            // so exactly one of the four reasons is filled in.
+            const char* failed = !a ? "request sender" : !b ? "server hire" : !c ? "actor lookup" : "server movement handler";
+            const char* reason = !a ? why : !b ? why2 : !c ? why3 : why4;
+            LOG_ERR("[grant] could not hook the %s (%s), so Broomy is not given this session.", failed,
+                    reason[0] ? reason : "no reason given");
             return false;
         }
         InstallCallCheck();

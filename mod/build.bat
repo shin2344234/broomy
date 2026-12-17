@@ -7,6 +7,7 @@ rem                      builders (tests\buildcheck.cpp says what IN and OUT hol
 rem   build.bat chartcheck IN OUT   the same for Broomy's charts (tests\chartcheck.cpp)
 rem   build.bat riderfind CHARTS SPLICED   riderfix's search for Kliff's chart words,
 rem                      against riderfix_offsets.py (tests\riderfind.cpp)
+rem   build.bat chaincheck   farhook::Chain over dummy functions another mod patched
 rem Call it by full quoted path from PowerShell; the space in the repo path
 rem breaks a bare `cmd /c build.bat`.
 setlocal
@@ -31,6 +32,7 @@ set "CHECK="
 if "%1"=="check" set "CHECK=buildcheck"
 if "%1"=="chartcheck" set "CHECK=chartcheck"
 if "%1"=="riderfind" set "CHECK=riderfind"
+if "%1"=="chaincheck" set "CHECK=chaincheck"
 if defined CHECK goto check
 "%CMAKE%" --build "%HERE%build"
 if errorlevel 1 exit /b 1

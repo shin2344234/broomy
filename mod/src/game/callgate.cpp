@@ -143,7 +143,7 @@ namespace bm::callgate
         uintptr_t at = bm::mem::Find(kSig_ReserveSlotChange);
         if (!at) at = bm::mem::Find(kSig_ReserveSlotChange3999);
         char why[128] = {};
-        if (!at || !bm::farhook::Install("reserve slot change", at, reinterpret_cast<void*>(&SlotChangeDetour),
+        if (!at || !bm::farhook::Chain("reserve slot change", at, reinterpret_cast<void*>(&SlotChangeDetour),
                                          reinterpret_cast<void**>(&g_slotOriginal), why, sizeof why))
         {
             LOG_ERR("[call] the reserve slot change %s, so the plugin cannot tell when Broomy is chosen.",

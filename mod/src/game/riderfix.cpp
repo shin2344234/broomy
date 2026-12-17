@@ -394,7 +394,7 @@ namespace bm::riderfix
             return false;
         }
         char why[160] = {};
-        if (!bm::farhook::Install("branch check", at, reinterpret_cast<void*>(&CheckDetour),
+        if (!bm::farhook::Chain("branch check", at, reinterpret_cast<void*>(&CheckDetour),
                               reinterpret_cast<void**>(&g_original), why, sizeof why))
         {
             LOG_ERR("[rider] could not hook the branch check: %s", why);

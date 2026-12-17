@@ -124,6 +124,18 @@ target_include_directories(riderfind PRIVATE src tests)
 target_compile_definitions(riderfind PRIVATE _CRT_SECURE_NO_WARNINGS)
 target_compile_options(riderfind PRIVATE /utf-8 /W3)
 
+# farhook::Chain over an entry another mod already patched, with dummy
+# functions and no game: build.bat chaincheck.
+add_executable(chaincheck EXCLUDE_FROM_ALL
+    tests/chaincheck.cpp
+    src/game/farhook.cpp
+    src/game/mem.cpp
+)
+target_include_directories(chaincheck PRIVATE src ${minhook_SOURCE_DIR}/src/hde)
+target_link_libraries(chaincheck PRIVATE minhook)
+target_compile_definitions(chaincheck PRIVATE WIN32_LEAN_AND_MEAN NOMINMAX _CRT_SECURE_NO_WARNINGS)
+target_compile_options(chaincheck PRIVATE /utf-8 /W3)
+
 add_custom_command(TARGET Broomy POST_BUILD
     COMMAND ${CMAKE_COMMAND} -E make_directory "${CMAKE_SOURCE_DIR}/dist"
     COMMAND ${CMAKE_COMMAND} -E copy "$<TARGET_FILE:Broomy>" "${CMAKE_SOURCE_DIR}/dist/"

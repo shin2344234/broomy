@@ -375,9 +375,9 @@ namespace bm::gamefile
             return false;
         }
         char why[96] = {}, why2[96] = {};
-        const bool a = farhook::Install("resource read", read, reinterpret_cast<void*>(&ReadDetour),
+        const bool a = farhook::Chain("resource read", read, reinterpret_cast<void*>(&ReadDetour),
                                         reinterpret_cast<void**>(&g_readOriginal), why, sizeof why);
-        const bool b = a && farhook::Install("appearance loader", appLoad, reinterpret_cast<void*>(&AppearanceDetour),
+        const bool b = a && farhook::Chain("appearance loader", appLoad, reinterpret_cast<void*>(&AppearanceDetour),
                                              reinterpret_cast<void**>(&g_appearanceOriginal), why2, sizeof why2);
         if (!a || !b)
         {
@@ -430,7 +430,7 @@ namespace bm::gamefile
                 haveAsync ? ", all name the same function after it" : ", and they do not agree on the one after it");
         }
         if (haveAsync &&
-            farhook::Install("async load", async, reinterpret_cast<void*>(&AsyncDetour),
+            farhook::Chain("async load", async, reinterpret_cast<void*>(&AsyncDetour),
                              reinterpret_cast<void**>(&g_asyncOriginal), why3, sizeof why3))
         {
             // The job pointer's offset is in the async load's own code:
@@ -459,11 +459,11 @@ namespace bm::gamefile
         const uintptr_t exists = mem::FindUnique(kSig_LoaderExists);
         const uintptr_t indexOf = mem::FindUnique(kSig_LoaderIndexOf);
         char why4[96] = "not found", why5[96] = "not found", why6[96] = "not found";
-        const bool f = find && farhook::Install("loader find", find, reinterpret_cast<void*>(&FindDetour),
+        const bool f = find && farhook::Chain("loader find", find, reinterpret_cast<void*>(&FindDetour),
                                                 reinterpret_cast<void**>(&g_findOriginal), why4, sizeof why4);
-        const bool e = exists && farhook::Install("loader exists", exists, reinterpret_cast<void*>(&ExistsDetour),
+        const bool e = exists && farhook::Chain("loader exists", exists, reinterpret_cast<void*>(&ExistsDetour),
                                                   reinterpret_cast<void**>(&g_existsOriginal), why5, sizeof why5);
-        const bool x = indexOf && farhook::Install("loader index of", indexOf, reinterpret_cast<void*>(&IndexOfDetour),
+        const bool x = indexOf && farhook::Chain("loader index of", indexOf, reinterpret_cast<void*>(&IndexOfDetour),
                                                    reinterpret_cast<void**>(&g_indexOfOriginal), why6, sizeof why6);
         if (f && e && x)
             LOG("[files] finds and existence checks redirected too, +0x%llX, +0x%llX and +0x%llX.",

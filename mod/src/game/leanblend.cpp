@@ -87,7 +87,7 @@ namespace bm::leanblend
     {
         const uintptr_t at = bm::mem::Find(kSig_BlendUpdate);
         char why[128] = {};
-        if (!at || !bm::farhook::Install("blend update", at, reinterpret_cast<void*>(&Detour),
+        if (!at || !bm::farhook::Chain("blend update", at, reinterpret_cast<void*>(&Detour),
                                          reinterpret_cast<void**>(&g_original), why, sizeof why))
         {
             LOG_ERR("[lean] the blend update %s, so Kliff's lean changes only when Broomy's state does.",
