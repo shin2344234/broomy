@@ -1,7 +1,14 @@
-# Broomy 1.0.18
+# Broomy 1.0.19
 
-For Crimson Desert exe 1.0.0.4014 (game 2.07.01) and exe 1.0.0.3999 (game
-2.07.00). On exe 1.0.0.3850 or 1.0.0.3840 use Broomy 1.0.16, on exe 1.0.0.3732 use Broomy 1.0.14, on exe 1.0.0.3663 use Broomy 1.0.13, and on an older game Broomy 1.0.11.
+For Crimson Desert exe 1.0.0.4090 (game 2.07.02), exe 1.0.0.4014 (game 2.07.01)
+and exe 1.0.0.3999 (game 2.07.00). On exe 1.0.0.3850 or 1.0.0.3840 use Broomy 1.0.16, on exe 1.0.0.3732 use Broomy 1.0.14, on exe 1.0.0.3663 use Broomy 1.0.13, and on an older game Broomy 1.0.11.
+
+1.0.19 gives Broomy when another mod has already hooked one of the game
+functions Broomy uses to grant the broom. 1.0.18 refused to hook there, so the
+broom never showed up. If a hook still fails, the log now names which one.
+Reported by ardenness. 1.0.18 already runs on 2.07.02, and 1.0.19 is checked
+against the 4090 exe too. It is not tested in play. If you play it, please say
+how it went, working or not.
 
 1.0.18 is the port to 4014. 1.0.17 can't find the game's loading message there,
 so it never gives your save the broom. 1.0.18 finds it by the game's own code.
