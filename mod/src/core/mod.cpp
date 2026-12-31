@@ -31,6 +31,7 @@
 #include "game/riderfix.h"
 #include "game/sidesaddleclips.h"
 #include "ini_default.h"
+#include "integrations/cmm/cmm_integration.h"
 #include "version.h"
 
 namespace
@@ -329,10 +330,13 @@ namespace bm::Mod
         }
         Log::Claim(BM_FILEBASE);
         g_thread = CreateThread(nullptr, 0, Worker, nullptr, 0, nullptr);
+        //CMM integration: detects CrimsonModMenu.asi at runtime and registers settings; does nothing when the host is absent.
+        bm::cmm::Initialize();
     }
 
     void Shutdown(bool processExiting)
     {
+        bm::cmm::Shutdown(processExiting);
         g_stop.store(true);
         if (processExiting)
         {

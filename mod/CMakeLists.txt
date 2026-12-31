@@ -13,6 +13,10 @@ set(CMAKE_CXX_STANDARD 17)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
 set(CMAKE_MSVC_RUNTIME_LIBRARY "MultiThreaded$<$<CONFIG:Debug>:Debug>") # static CRT, no redist needed
 
+# CMM SDK include directory, defaulting to the sibling include/ of this repository.
+# Runtime detection of CrimsonModMenu.asi determines whether the integration activates.
+set(BM_CMM_INCLUDE_DIR "${CMAKE_CURRENT_SOURCE_DIR}/include/cmm" CACHE PATH "Crimson Mod Menu SDK include directory")
+
 include(FetchContent)
 set(FETCHCONTENT_QUIET FALSE)
 
@@ -67,6 +71,7 @@ add_library(Broomy SHARED
     src/game/chartwalk.cpp
     src/game/aimrate.cpp
     src/game/leanblend.cpp
+    src/integrations/cmm/cmm_integration.cpp
     src/resources.rc
 )
 
@@ -76,6 +81,8 @@ set_source_files_properties(src/resources.rc PROPERTIES OBJECT_DEPENDS
     "${CMAKE_CURRENT_SOURCE_DIR}/Broomy.ini")
 
 target_include_directories(Broomy PRIVATE src "${CMAKE_CURRENT_BINARY_DIR}/generated" ${minhook_SOURCE_DIR}/src/hde)
+# Add the CMM SDK include path.
+target_include_directories(Broomy PRIVATE "${BM_CMM_INCLUDE_DIR}")
 target_link_libraries(Broomy PRIVATE minhook version)
 target_compile_definitions(Broomy PRIVATE WIN32_LEAN_AND_MEAN NOMINMAX _CRT_SECURE_NO_WARNINGS)
 target_compile_options(Broomy PRIVATE /utf-8 /W3)
